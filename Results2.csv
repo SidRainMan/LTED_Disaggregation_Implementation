@@ -1,0 +1,1589 @@
+Timestamp,Unix_Time,Target_Jump_Watts,Predicted_Appliance,Actual_Event_Cause,Verification_Status
+2011-04-18 13:39:41,1303133981,293.49,refrigerator (Ch5) + lighting (Ch9),bathroom_gfi (Ch12),Mislabeled
+2011-04-18 13:39:43,1303133983,1288.24,refrigerator (Ch5) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-18 14:27:10,1303136830,589.67,dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-18 14:27:13,1303136833,515.77,lighting (Ch17) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-18 14:28:06,1303136886,1065.18,kitchen_outlets (Ch15),microwave (Ch11),Mislabeled
+2011-04-18 14:42:56,1303137776,372.98,washer_dryer (Ch10),refrigerator (Ch5),Mislabeled
+2011-04-18 15:29:43,1303140583,615.93,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-18 15:29:46,1303140586,578.77,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-18 15:30:23,1303140623,1296.17,refrigerator (Ch5) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-18 15:46:14,1303141574,673.8,dishwaser (Ch6) + kitchen_outlets (Ch8),Unknown Noise/Standby,Mislabeled
+2011-04-18 15:46:17,1303141577,353.38,refrigerator (Ch5) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-18 15:47:13,1303141633,858.19,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-18 15:51:26,1303141886,665.18,dishwaser (Ch6) + electric_heat (Ch13),microwave (Ch11),Mislabeled
+2011-04-18 15:51:29,1303141889,199.28,refrigerator (Ch5),microwave (Ch11),Mislabeled
+2011-04-18 15:52:46,1303141966,1023.44,stove (Ch14),microwave (Ch11),Mislabeled
+2011-04-18 18:57:04,1303153024,1267.13,refrigerator (Ch5) + kitchen_outlets (Ch15),kitchen_outlets (Ch16),Mislabeled
+2011-04-18 18:57:33,1303153053,690.83,dishwaser (Ch6) + lighting (Ch18),microwave (Ch11),Mislabeled
+2011-04-18 18:57:36,1303153056,429.63,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-18 18:58:34,1303153114,906.3,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-18 18:59:38,1303153178,1467.01,oven (Ch4) + lighting (Ch18),kitchen_outlets (Ch16),Mislabeled
+2011-04-18 19:00:01,1303153201,1395.72,oven (Ch3) + kitchen_outlets (Ch8),kitchen_outlets (Ch16),Mislabeled
+2011-04-18 19:00:13,1303153213,1094.55,kitchen_outlets (Ch7) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-18 19:00:32,1303153232,1452.66,oven (Ch4) + kitchen_outlets (Ch8),Unknown Noise/Standby,Mislabeled
+2011-04-18 19:00:45,1303153245,1429.98,oven (Ch4) + washer_dryer (Ch19),Unknown Noise/Standby,Mislabeled
+2011-04-18 19:01:01,1303153261,1475.89,oven (Ch4) + lighting (Ch17),kitchen_outlets (Ch16),Mislabeled
+2011-04-18 19:01:16,1303153276,891.45,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-18 19:01:31,1303153291,1355.91,oven (Ch3),kitchen_outlets (Ch16),Mislabeled
+2011-04-18 19:01:47,1303153307,1092.75,dishwaser (Ch6) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-18 19:02:02,1303153322,849.04,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-18 19:02:19,1303153339,926.43,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-18 19:02:32,1303153352,1134.17,lighting (Ch17) + kitchen_outlets (Ch15),kitchen_outlets (Ch16),Mislabeled
+2011-04-18 19:02:51,1303153371,944.94,stove (Ch14),kitchen_outlets (Ch16),Mislabeled
+2011-04-18 19:03:04,1303153384,1520.49,bathroom_gfi (Ch12),Unknown Noise/Standby,Mislabeled
+2011-04-18 19:03:25,1303153405,1452.68,oven (Ch4) + kitchen_outlets (Ch8),kitchen_outlets (Ch16),Mislabeled
+2011-04-18 19:03:37,1303153417,1336.04,oven (Ch3),kitchen_outlets (Ch16),Mislabeled
+2011-04-18 19:03:59,1303153439,1525.53,washer_dryer (Ch10) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-18 19:04:11,1303153451,1221.83,refrigerator (Ch5) + stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-18 19:04:35,1303153475,1531.09,kitchen_outlets (Ch16),kitchen_outlets (Ch16),Correct
+2011-04-18 19:04:47,1303153487,781.68,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-18 19:05:11,1303153511,901.15,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-18 19:05:23,1303153523,1281.86,refrigerator (Ch5) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-18 19:05:48,1303153548,1257.88,lighting (Ch9) + microwave (Ch11),kitchen_outlets (Ch16),Mislabeled
+2011-04-18 19:05:59,1303153559,1532.02,washer_dryer (Ch19) + bathroom_gfi (Ch12),Unknown Noise/Standby,Mislabeled
+2011-04-18 19:06:25,1303153585,924.93,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-18 19:06:36,1303153596,1424.76,oven (Ch3) + lighting (Ch17),kitchen_outlets (Ch16),Mislabeled
+2011-04-18 19:07:02,1303153622,971.25,stove (Ch14),kitchen_outlets (Ch16),Mislabeled
+2011-04-18 19:07:14,1303153634,1337.61,oven (Ch3),Unknown Noise/Standby,Mislabeled
+2011-04-18 19:07:41,1303153661,1529.44,kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-18 19:07:52,1303153672,946.79,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-18 19:08:19,1303153699,1228.2,lighting (Ch18) + microwave (Ch11),kitchen_outlets (Ch16),Mislabeled
+2011-04-18 19:08:56,1303153736,1529.71,kitchen_outlets (Ch16),kitchen_outlets (Ch16),Correct
+2011-04-18 19:09:07,1303153747,1272.36,refrigerator (Ch5) + kitchen_outlets (Ch15),kitchen_outlets (Ch16),Mislabeled
+2011-04-18 19:09:33,1303153773,1312.72,refrigerator (Ch5) + kitchen_outlets (Ch15),kitchen_outlets (Ch16),Mislabeled
+2011-04-18 19:09:44,1303153784,1431.45,oven (Ch4) + washer_dryer (Ch19),kitchen_outlets (Ch16),Mislabeled
+2011-04-18 19:10:10,1303153810,706.55,dishwaser (Ch6) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-04-18 19:10:14,1303153814,636.82,dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-18 20:11:07,1303157467,620.0,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-18 20:11:09,1303157469,358.64,refrigerator (Ch5) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-18 20:12:31,1303157551,196.9,refrigerator (Ch5),refrigerator (Ch5),Correct
+2011-04-18 20:14:08,1303157648,883.71,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-18 22:30:29,1303165829,651.4,refrigerator (Ch5) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-18 22:30:32,1303165832,448.92,washer_dryer (Ch10),kitchen_outlets (Ch8) + microwave (Ch11),Mislabeled
+2011-04-18 22:30:41,1303165841,887.54,refrigerator (Ch5) + dishwaser (Ch6),kitchen_outlets (Ch8),Mislabeled
+2011-04-18 22:31:00,1303165860,595.3,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-18 22:31:13,1303165873,1315.52,refrigerator (Ch5) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-18 22:31:32,1303165892,604.52,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-18 22:31:45,1303165905,1524.54,washer_dryer (Ch10) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-18 22:32:04,1303165924,598.4,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-18 22:32:17,1303165937,1427.92,oven (Ch3) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-04-18 22:35:42,1303166142,594.46,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-18 22:35:45,1303166145,568.79,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-18 22:35:53,1303166153,1361.42,oven (Ch3),microwave (Ch11),Mislabeled
+2011-04-18 22:36:13,1303166173,551.6,lighting (Ch9) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-18 22:36:25,1303166185,806.69,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-18 22:36:44,1303166204,526.07,lighting (Ch9) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-18 22:36:47,1303166207,598.78,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-18 22:36:57,1303166217,1437.14,oven (Ch4) + electric_heat (Ch13),microwave (Ch11),Mislabeled
+2011-04-18 22:37:17,1303166237,656.56,dishwaser (Ch6) + washer_dryer (Ch19),microwave (Ch11),Mislabeled
+2011-04-18 22:37:29,1303166249,943.27,stove (Ch14),microwave (Ch11),Mislabeled
+2011-04-18 22:37:51,1303166271,821.21,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-18 22:38:01,1303166281,1457.39,oven (Ch4) + lighting (Ch18),microwave (Ch11),Mislabeled
+2011-04-18 22:38:22,1303166302,651.89,refrigerator (Ch5) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-18 22:38:33,1303166313,1089.39,washer_dryer (Ch19) + kitchen_outlets (Ch15),microwave (Ch11),Mislabeled
+2011-04-18 22:39:02,1303166342,607.36,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-18 22:39:04,1303166344,559.24,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-18 22:39:13,1303166353,1428.72,oven (Ch3) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-04-18 22:39:34,1303166374,624.98,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-18 22:39:45,1303166385,1080.95,lighting (Ch18) + stove (Ch14),microwave (Ch11),Mislabeled
+2011-04-18 22:43:27,1303166607,2260.86,microwave (Ch11) + kitchen_outlets (Ch15),oven (Ch3) + oven (Ch4),Mislabeled
+2011-04-18 22:48:12,1303166892,3180.31,washer_dryer (Ch20) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-18 22:51:29,1303167089,2396.51,oven (Ch3) + stove (Ch14),oven (Ch3) + oven (Ch4),Mislabeled
+2011-04-18 22:52:44,1303167164,2246.92,microwave (Ch11) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-18 22:58:30,1303167510,2951.61,oven (Ch4) + kitchen_outlets (Ch16),oven (Ch3) + oven (Ch4),Mislabeled
+2011-04-18 22:59:45,1303167585,3737.48,washer_dryer (Ch20) + stove (Ch14),oven (Ch3) + oven (Ch4),Mislabeled
+2011-04-18 23:02:01,1303167721,3546.73,washer_dryer (Ch20) + stove (Ch14),oven (Ch3) + oven (Ch4),Mislabeled
+2011-04-18 23:03:05,1303167785,4072.72,oven (Ch3) + washer_dryer (Ch20),Unknown Noise/Standby,Mislabeled
+2011-04-18 23:03:42,1303167822,625.59,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-18 23:03:45,1303167825,813.36,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-18 23:08:04,1303168084,3529.52,dishwaser (Ch6) + washer_dryer (Ch20),oven (Ch3) + oven (Ch4),Mislabeled
+2011-04-18 23:08:21,1303168101,1295.66,refrigerator (Ch5) + kitchen_outlets (Ch15),microwave (Ch11),Mislabeled
+2011-04-18 23:09:22,1303168162,3725.39,washer_dryer (Ch20) + stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-18 23:16:33,1303168593,3784.43,washer_dryer (Ch20) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-18 23:17:49,1303168669,3633.98,washer_dryer (Ch20) + stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-18 23:18:51,1303168731,4113.33,oven (Ch4) + washer_dryer (Ch20),oven (Ch3) + oven (Ch4) + kitchen_outlets (Ch8),Mislabeled
+2011-04-18 23:19:43,1303168783,2165.18,dishwaser (Ch6) + kitchen_outlets (Ch16),oven (Ch3) + oven (Ch4),Mislabeled
+2011-04-18 23:22:12,1303168932,594.82,dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-18 23:22:15,1303168935,456.76,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-18 23:24:12,1303169052,1074.95,kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-18 23:43:17,1303170197,578.58,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-18 23:46:17,1303170377,1394.21,oven (Ch3) + kitchen_outlets (Ch8),Unknown Noise/Standby,Mislabeled
+2011-04-19 00:10:56,1303171856,199.73,refrigerator (Ch5),refrigerator (Ch5),Correct
+2011-04-19 00:11:34,1303171894,514.75,lighting (Ch17) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-19 00:11:37,1303171897,491.91,kitchen_outlets (Ch8) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-19 00:12:19,1303171939,1292.23,refrigerator (Ch5) + kitchen_outlets (Ch15),microwave (Ch11),Mislabeled
+2011-04-19 00:19:51,1303172391,116.0,lighting (Ch17) + lighting (Ch18),dishwaser (Ch6),Mislabeled
+2011-04-19 00:20:21,1303172421,226.91,refrigerator (Ch5) + kitchen_outlets (Ch8),dishwaser (Ch6),Mislabeled
+2011-04-19 00:27:52,1303172872,798.08,refrigerator (Ch5) + dishwaser (Ch6),dishwaser (Ch6),Mislabeled
+2011-04-19 00:29:51,1303172991,796.4,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-19 00:30:07,1303173007,671.08,dishwaser (Ch6) + kitchen_outlets (Ch8),dishwaser (Ch6),Mislabeled
+2011-04-19 00:33:07,1303173187,960.74,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-19 00:33:23,1303173203,869.14,refrigerator (Ch5) + dishwaser (Ch6),dishwaser (Ch6),Mislabeled
+2011-04-19 00:36:22,1303173382,703.65,dishwaser (Ch6) + lighting (Ch17),dishwaser (Ch6),Mislabeled
+2011-04-19 00:36:36,1303173396,278.78,refrigerator (Ch5) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-04-19 01:01:21,1303174881,661.33,dishwaser (Ch6) + kitchen_outlets (Ch7),dishwaser (Ch6),Mislabeled
+2011-04-19 01:03:22,1303175002,94.51,kitchen_outlets (Ch7) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-04-19 01:03:36,1303175016,184.78,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-04-19 01:10:51,1303175451,186.28,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-04-19 01:11:51,1303175511,183.43,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-04-19 01:12:36,1303175556,125.41,lighting (Ch9) + lighting (Ch18),dishwaser (Ch6),Mislabeled
+2011-04-19 01:12:51,1303175571,176.46,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-04-19 01:22:57,1303176177,542.38,lighting (Ch9) + washer_dryer (Ch10),dishwaser (Ch6),Mislabeled
+2011-04-19 01:44:27,1303177467,501.47,lighting (Ch18) + washer_dryer (Ch10),dishwaser (Ch6),Mislabeled
+2011-04-19 02:01:58,1303178518,869.43,refrigerator (Ch5) + dishwaser (Ch6),dishwaser (Ch6),Mislabeled
+2011-04-19 02:08:58,1303178938,494.82,lighting (Ch18) + washer_dryer (Ch10),dishwaser (Ch6),Mislabeled
+2011-04-19 02:14:57,1303179297,282.3,refrigerator (Ch5) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-04-19 03:13:04,1303182784,792.95,refrigerator (Ch5) + dishwaser (Ch6),kitchen_outlets (Ch16),Mislabeled
+2011-04-19 03:15:31,1303182931,1439.84,oven (Ch4) + kitchen_outlets (Ch8),kitchen_outlets (Ch16),Mislabeled
+2011-04-19 03:16:01,1303182961,1507.15,bathroom_gfi (Ch12),Unknown Noise/Standby,Mislabeled
+2011-04-19 03:16:53,1303183013,1194.16,washer_dryer (Ch19) + microwave (Ch11),kitchen_outlets (Ch16),Mislabeled
+2011-04-19 11:19:35,1303211975,730.91,dishwaser (Ch6) + lighting (Ch9),kitchen_outlets (Ch15),Mislabeled
+2011-04-19 11:20:42,1303212042,709.53,dishwaser (Ch6) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-19 11:22:31,1303212151,1053.79,electric_heat (Ch13) + stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-19 11:23:28,1303212208,1046.1,washer_dryer (Ch19) + stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-19 11:24:27,1303212267,632.12,dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-19 11:38:35,1303213115,598.85,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-19 11:40:36,1303213236,867.98,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-19 11:55:53,1303214153,320.82,refrigerator (Ch5) + lighting (Ch9),bathroom_gfi (Ch12),Mislabeled
+2011-04-19 11:55:57,1303214157,790.91,refrigerator (Ch5) + dishwaser (Ch6),bathroom_gfi (Ch12),Mislabeled
+2011-04-19 12:00:51,1303214451,1133.33,lighting (Ch17) + kitchen_outlets (Ch15),bathroom_gfi (Ch12),Mislabeled
+2011-04-19 13:35:28,1303220128,568.58,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-19 13:35:31,1303220131,516.79,lighting (Ch17) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-19 13:36:29,1303220189,1047.29,washer_dryer (Ch19) + stove (Ch14),microwave (Ch11),Mislabeled
+2011-04-19 13:40:48,1303220448,565.29,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-19 13:40:50,1303220450,559.48,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-19 13:42:01,1303220521,895.65,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-19 15:04:19,1303225459,584.83,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-19 15:04:22,1303225462,857.34,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-19 15:04:27,1303225467,1324.45,oven (Ch3),microwave (Ch11),Mislabeled
+2011-04-19 21:29:41,1303248581,538.06,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-19 21:29:44,1303248584,574.48,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-19 21:32:41,1303248761,1256.23,lighting (Ch9) + microwave (Ch11),Unknown Noise/Standby,Mislabeled
+2011-04-19 21:56:43,1303250203,604.31,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-19 21:56:46,1303250206,481.46,kitchen_outlets (Ch8) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-19 21:57:28,1303250248,1480.45,washer_dryer (Ch10) + stove (Ch14),microwave (Ch11),Mislabeled
+2011-04-20 00:42:37,1303260157,512.34,lighting (Ch17) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-20 00:42:39,1303260159,391.42,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-20 00:42:41,1303260161,334.6,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-20 00:43:17,1303260197,1083.88,lighting (Ch18) + stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-20 01:05:27,1303261527,535.59,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-20 01:05:29,1303261529,879.76,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-20 01:08:44,1303261724,1415.19,oven (Ch3) + lighting (Ch18),microwave (Ch11),Mislabeled
+2011-04-20 06:47:29,1303282049,392.14,washer_dryer (Ch10),refrigerator (Ch5),Mislabeled
+2011-04-20 10:18:04,1303294684,779.72,refrigerator (Ch5) + dishwaser (Ch6),kitchen_outlets (Ch15),Mislabeled
+2011-04-20 10:23:07,1303294987,792.07,refrigerator (Ch5) + dishwaser (Ch6),kitchen_outlets (Ch15),Mislabeled
+2011-04-20 10:24:41,1303295081,838.42,refrigerator (Ch5) + dishwaser (Ch6),kitchen_outlets (Ch15),Mislabeled
+2011-04-20 10:24:53,1303295093,758.71,dishwaser (Ch6) + lighting (Ch9),kitchen_outlets (Ch15),Mislabeled
+2011-04-20 10:27:27,1303295247,920.36,refrigerator (Ch5) + dishwaser (Ch6),kitchen_outlets (Ch15),Mislabeled
+2011-04-20 10:27:39,1303295259,950.45,stove (Ch14),kitchen_outlets (Ch15),Mislabeled
+2011-04-20 10:30:07,1303295407,1037.34,stove (Ch14),kitchen_outlets (Ch15),Mislabeled
+2011-04-20 10:30:19,1303295419,795.82,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-20 10:33:39,1303295619,568.1,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-20 10:33:41,1303295621,917.61,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-20 10:34:39,1303295679,1511.44,bathroom_gfi (Ch12),microwave (Ch11),Mislabeled
+2011-04-20 11:17:51,1303298271,532.11,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-20 11:17:54,1303298274,460.18,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-20 11:19:51,1303298391,933.4,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-20 11:20:45,1303298445,551.96,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-20 11:21:43,1303298503,1431.26,oven (Ch4) + washer_dryer (Ch19),microwave (Ch11),Mislabeled
+2011-04-20 12:43:25,1303303405,1204.46,kitchen_outlets (Ch8) + microwave (Ch11),bathroom_gfi (Ch12),Mislabeled
+2011-04-20 12:47:49,1303303669,897.95,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-20 12:47:56,1303303676,1087.53,washer_dryer (Ch19) + kitchen_outlets (Ch15),bathroom_gfi (Ch12),Mislabeled
+2011-04-20 12:48:20,1303303700,1546.91,kitchen_outlets (Ch8) + bathroom_gfi (Ch12),Unknown Noise/Standby,Mislabeled
+2011-04-20 12:49:35,1303303775,1101.27,lighting (Ch9) + stove (Ch14),bathroom_gfi (Ch12),Mislabeled
+2011-04-20 12:50:45,1303303845,1108.07,kitchen_outlets (Ch8) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-20 12:50:55,1303303855,1589.27,lighting (Ch9) + bathroom_gfi (Ch12),bathroom_gfi (Ch12),Mislabeled
+2011-04-20 12:51:29,1303303889,1361.7,oven (Ch3),Unknown Noise/Standby,Mislabeled
+2011-04-20 12:54:45,1303304085,533.54,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-20 12:54:48,1303304088,569.19,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-20 12:55:45,1303304145,795.18,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-20 12:57:52,1303304272,594.8,dishwaser (Ch6),lighting (Ch18) + microwave (Ch11),Mislabeled
+2011-04-20 12:57:54,1303304274,369.76,washer_dryer (Ch10),lighting (Ch18) + microwave (Ch11),Mislabeled
+2011-04-20 12:59:13,1303304353,859.05,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-20 21:07:53,1303333673,612.21,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-20 21:09:52,1303333792,1555.31,kitchen_outlets (Ch8) + kitchen_outlets (Ch16),microwave (Ch11),Mislabeled
+2011-04-20 21:11:09,1303333869,613.35,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-20 21:11:12,1303333872,235.92,refrigerator (Ch5) + kitchen_outlets (Ch8),Unknown Noise/Standby,Mislabeled
+2011-04-20 21:12:09,1303333929,1018.74,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-20 21:12:27,1303333947,619.23,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-20 21:15:27,1303334127,1034.57,stove (Ch14),microwave (Ch11),Mislabeled
+2011-04-20 21:21:41,1303334501,620.44,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-20 21:21:43,1303334503,373.36,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-20 21:24:11,1303334651,1172.41,microwave (Ch11),microwave (Ch11),Correct
+2011-04-20 21:39:04,1303335544,627.04,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-20 21:39:07,1303335547,424.79,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-20 21:39:39,1303335579,1343.98,oven (Ch3),microwave (Ch11),Mislabeled
+2011-04-20 21:39:46,1303335586,623.57,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-20 21:39:49,1303335589,484.6,kitchen_outlets (Ch8) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-20 21:40:36,1303335636,931.97,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-20 23:11:38,1303341098,642.32,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-20 23:11:41,1303341101,347.59,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-20 23:14:39,1303341279,1116.62,lighting (Ch18) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-21 10:33:37,1303382017,1235.81,lighting (Ch17) + microwave (Ch11),Unknown Noise/Standby,Mislabeled
+2011-04-21 11:23:02,1303384982,594.78,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-21 11:23:05,1303384985,455.96,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-21 11:24:58,1303385098,964.58,stove (Ch14),kitchen_outlets (Ch15),Mislabeled
+2011-04-21 11:25:02,1303385102,1030.02,stove (Ch14),microwave (Ch11),Mislabeled
+2011-04-21 11:29:24,1303385364,788.39,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-21 11:29:42,1303385382,858.15,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-21 12:15:47,1303388147,621.81,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-21 12:16:48,1303388208,966.89,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-21 12:20:25,1303388425,408.45,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-21 12:21:42,1303388502,938.97,stove (Ch14),microwave (Ch11),Mislabeled
+2011-04-21 17:37:06,1303407426,682.07,dishwaser (Ch6) + lighting (Ch18),microwave (Ch11),Mislabeled
+2011-04-21 17:37:35,1303407455,1489.07,oven (Ch4) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-21 17:40:49,1303407649,680.44,dishwaser (Ch6) + kitchen_outlets (Ch8),microwave (Ch11),Mislabeled
+2011-04-21 17:40:52,1303407652,376.81,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-21 17:41:01,1303407661,1251.13,lighting (Ch9) + microwave (Ch11),microwave (Ch11),Mislabeled
+2011-04-21 19:50:02,1303415402,661.88,dishwaser (Ch6) + kitchen_outlets (Ch7),microwave (Ch11),Mislabeled
+2011-04-21 19:50:04,1303415404,735.43,dishwaser (Ch6) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-21 19:53:02,1303415582,1429.34,oven (Ch3) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-04-21 20:18:50,1303417130,1189.02,washer_dryer (Ch19) + microwave (Ch11),microwave (Ch11),Mislabeled
+2011-04-21 20:18:52,1303417132,290.14,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-21 20:19:34,1303417174,1494.6,oven (Ch4) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-22 00:02:52,1303430572,441.03,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-22 00:02:55,1303430575,567.94,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-22 00:05:52,1303430752,1279.34,refrigerator (Ch5) + kitchen_outlets (Ch15),microwave (Ch11),Mislabeled
+2011-04-22 02:44:52,1303440292,220.43,refrigerator (Ch5) + kitchen_outlets (Ch7),refrigerator (Ch5),Mislabeled
+2011-04-22 11:18:56,1303471136,1482.13,washer_dryer (Ch10) + stove (Ch14),bathroom_gfi (Ch12),Mislabeled
+2011-04-22 11:23:19,1303471399,1376.09,refrigerator (Ch5) + microwave (Ch11),bathroom_gfi (Ch12),Mislabeled
+2011-04-22 12:08:55,1303474135,515.42,lighting (Ch17) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-22 12:08:58,1303474138,530.2,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-22 12:09:56,1303474196,1228.07,lighting (Ch18) + microwave (Ch11),microwave (Ch11),Mislabeled
+2011-04-22 13:56:24,1303480584,1069.73,kitchen_outlets (Ch15),kitchen_outlets (Ch15),Correct
+2011-04-22 14:01:13,1303480873,651.46,refrigerator (Ch5) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-22 14:02:55,1303480975,811.76,refrigerator (Ch5) + dishwaser (Ch6),kitchen_outlets (Ch15),Mislabeled
+2011-04-22 14:03:47,1303481027,675.05,dishwaser (Ch6) + kitchen_outlets (Ch8),microwave (Ch11),Mislabeled
+2011-04-22 14:03:49,1303481029,837.39,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-22 14:04:47,1303481087,1085.85,lighting (Ch18) + stove (Ch14),microwave (Ch11),Mislabeled
+2011-04-22 19:34:13,1303500853,1583.15,lighting (Ch17) + bathroom_gfi (Ch12),bathroom_gfi (Ch12),Mislabeled
+2011-04-22 19:36:46,1303501006,1404.22,oven (Ch4),bathroom_gfi (Ch12),Mislabeled
+2011-04-23 12:42:24,1303562544,1021.02,stove (Ch14),kitchen_outlets (Ch15),Mislabeled
+2011-04-23 12:44:06,1303562646,291.99,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-23 12:44:08,1303562648,843.2,refrigerator (Ch5) + dishwaser (Ch6),refrigerator (Ch5) + microwave (Ch11),Mislabeled
+2011-04-23 12:45:06,1303562706,853.05,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-23 12:46:37,1303562797,290.1,refrigerator (Ch5) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-23 12:46:39,1303562799,902.25,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-23 12:47:54,1303562874,517.35,lighting (Ch17) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-23 12:48:37,1303562917,1339.11,oven (Ch3),Unknown Noise/Standby,Mislabeled
+2011-04-23 12:49:26,1303562966,281.83,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-23 12:49:32,1303562972,343.06,refrigerator (Ch5) + lighting (Ch9),kitchen_outlets (Ch15),Mislabeled
+2011-04-23 12:50:02,1303563002,211.07,refrigerator (Ch5) + washer_dryer (Ch19),refrigerator (Ch5),Mislabeled
+2011-04-23 12:50:25,1303563025,1374.43,refrigerator (Ch5) + microwave (Ch11),microwave (Ch11),Mislabeled
+2011-04-23 14:53:16,1303570396,584.05,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-23 14:53:18,1303570398,409.15,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-23 14:54:17,1303570457,1190.46,washer_dryer (Ch19) + microwave (Ch11),microwave (Ch11),Mislabeled
+2011-04-23 14:56:56,1303570616,1596.69,lighting (Ch9) + kitchen_outlets (Ch16),bathroom_gfi (Ch12),Mislabeled
+2011-04-23 15:00:09,1303570809,816.65,refrigerator (Ch5) + dishwaser (Ch6),bathroom_gfi (Ch12),Mislabeled
+2011-04-23 15:06:14,1303571174,510.76,lighting (Ch18) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-23 15:06:17,1303571177,514.07,lighting (Ch17) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-23 15:07:43,1303571263,827.05,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-23 16:14:32,1303575272,183.42,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-04-23 16:14:37,1303575277,164.98,lighting (Ch9) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-04-23 16:15:17,1303575317,178.57,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-04-23 16:20:01,1303575601,508.23,lighting (Ch18) + washer_dryer (Ch10),refrigerator (Ch5) + microwave (Ch11),Mislabeled
+2011-04-23 16:20:04,1303575604,521.19,lighting (Ch17) + washer_dryer (Ch10),refrigerator (Ch5) + microwave (Ch11),Mislabeled
+2011-04-23 16:21:02,1303575662,1187.56,washer_dryer (Ch19) + microwave (Ch11),microwave (Ch11),Mislabeled
+2011-04-23 16:22:47,1303575767,227.79,refrigerator (Ch5) + kitchen_outlets (Ch8),dishwaser (Ch6),Mislabeled
+2011-04-23 16:23:09,1303575789,521.02,lighting (Ch17) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-23 16:23:12,1303575792,572.1,lighting (Ch9) + washer_dryer (Ch10),dishwaser (Ch6),Mislabeled
+2011-04-23 16:24:10,1303575850,1065.81,kitchen_outlets (Ch15),microwave (Ch11),Mislabeled
+2011-04-23 16:27:51,1303576071,1453.08,oven (Ch4) + kitchen_outlets (Ch8),Unknown Noise/Standby,Mislabeled
+2011-04-23 16:28:07,1303576087,1374.21,refrigerator (Ch5) + microwave (Ch11),refrigerator (Ch5) + kitchen_outlets (Ch16),Mislabeled
+2011-04-23 16:28:41,1303576121,1278.07,refrigerator (Ch5) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-23 16:28:49,1303576129,1181.41,microwave (Ch11),kitchen_outlets (Ch16),Mislabeled
+2011-04-23 16:29:35,1303576175,811.91,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-23 16:30:19,1303576219,1012.81,stove (Ch14),dishwaser (Ch6) + microwave (Ch11),Mislabeled
+2011-04-23 16:30:21,1303576221,518.24,lighting (Ch17) + washer_dryer (Ch10),dishwaser (Ch6) + microwave (Ch11),Mislabeled
+2011-04-23 16:30:24,1303576224,469.3,washer_dryer (Ch19) + washer_dryer (Ch10),dishwaser (Ch6),Mislabeled
+2011-04-23 16:30:51,1303576251,813.02,refrigerator (Ch5) + dishwaser (Ch6),refrigerator (Ch5) + microwave (Ch11),Mislabeled
+2011-04-23 16:32:17,1303576337,1057.82,kitchen_outlets (Ch8) + stove (Ch14),dishwaser (Ch6),Mislabeled
+2011-04-23 16:32:34,1303576354,847.75,refrigerator (Ch5) + dishwaser (Ch6),dishwaser (Ch6),Mislabeled
+2011-04-23 16:35:33,1303576533,739.05,dishwaser (Ch6) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-04-23 16:35:47,1303576547,266.28,refrigerator (Ch5) + lighting (Ch17),dishwaser (Ch6),Mislabeled
+2011-04-23 16:35:49,1303576549,722.88,dishwaser (Ch6) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-04-23 16:38:47,1303576727,607.63,dishwaser (Ch6),dishwaser (Ch6),Correct
+2011-04-23 16:39:03,1303576743,516.11,lighting (Ch17) + washer_dryer (Ch10),dishwaser (Ch6),Mislabeled
+2011-04-23 17:02:37,1303578157,766.32,dishwaser (Ch6) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-23 17:04:36,1303578276,120.67,lighting (Ch17) + lighting (Ch18),Unknown Noise/Standby,Mislabeled
+2011-04-23 17:04:51,1303578291,98.41,lighting (Ch9) + electric_heat (Ch13),dishwaser (Ch6),Mislabeled
+2011-04-23 17:10:51,1303578651,180.04,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-04-23 17:11:06,1303578666,182.67,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-04-23 17:11:52,1303578712,131.51,lighting (Ch9) + lighting (Ch18),Unknown Noise/Standby,Mislabeled
+2011-04-23 17:12:06,1303578726,186.39,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-04-23 17:12:51,1303578771,118.86,lighting (Ch17) + lighting (Ch18),dishwaser (Ch6),Mislabeled
+2011-04-23 17:13:05,1303578785,109.1,kitchen_outlets (Ch8) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-04-23 17:13:51,1303578831,184.88,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-04-23 17:14:06,1303578846,186.63,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-04-23 17:14:52,1303578892,138.19,lighting (Ch9) + lighting (Ch17),dishwaser (Ch6),Mislabeled
+2011-04-23 17:15:06,1303578906,191.72,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-04-23 17:24:12,1303579452,593.52,dishwaser (Ch6),dishwaser (Ch6),Correct
+2011-04-23 17:43:07,1303580587,736.14,dishwaser (Ch6) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-04-23 18:00:38,1303581638,962.93,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-23 18:06:37,1303581997,356.13,refrigerator (Ch5) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-23 18:07:38,1303582058,393.99,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-23 18:13:37,1303582417,297.04,refrigerator (Ch5) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-23 18:33:59,1303583639,950.57,stove (Ch14),kitchen_outlets (Ch16),Mislabeled
+2011-04-23 18:36:24,1303583784,1486.7,oven (Ch4) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-23 18:37:12,1303583832,1012.3,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-23 18:38:28,1303583908,1116.44,lighting (Ch18) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-23 18:59:05,1303585145,764.39,dishwaser (Ch6) + lighting (Ch9),washer_dryer (Ch10),Mislabeled
+2011-04-23 19:09:57,1303585797,664.49,dishwaser (Ch6) + electric_heat (Ch13),washer_dryer (Ch10),Mislabeled
+2011-04-23 19:10:05,1303585805,687.42,dishwaser (Ch6) + lighting (Ch18),washer_dryer (Ch10),Mislabeled
+2011-04-23 19:14:01,1303586041,488.95,kitchen_outlets (Ch8) + washer_dryer (Ch10),washer_dryer (Ch10),Mislabeled
+2011-04-23 19:18:29,1303586309,713.9,dishwaser (Ch6) + lighting (Ch9),washer_dryer (Ch10),Mislabeled
+2011-04-23 19:20:21,1303586421,451.54,washer_dryer (Ch10),washer_dryer (Ch10),Correct
+2011-04-23 19:20:29,1303586429,764.64,dishwaser (Ch6) + lighting (Ch9),washer_dryer (Ch10),Mislabeled
+2011-04-23 19:25:25,1303586725,667.76,dishwaser (Ch6) + kitchen_outlets (Ch8),Unknown Noise/Standby,Mislabeled
+2011-04-23 20:46:25,1303591585,85.59,kitchen_outlets (Ch7) + lighting (Ch17),washer_dryer (Ch20),Mislabeled
+2011-04-23 20:46:28,1303591588,55.63,lighting (Ch18),Unknown Noise/Standby,Mislabeled
+2011-04-23 20:46:32,1303591592,54.8,lighting (Ch18),Unknown Noise/Standby,Mislabeled
+2011-04-23 20:53:18,1303591998,620.63,dishwaser (Ch6),washer_dryer (Ch10),Mislabeled
+2011-04-23 20:56:12,1303592172,2972.3,oven (Ch4) + kitchen_outlets (Ch16),washer_dryer (Ch20) + washer_dryer (Ch10),Mislabeled
+2011-04-23 20:56:47,1303592207,3349.86,dishwaser (Ch6) + washer_dryer (Ch20),washer_dryer (Ch20) + washer_dryer (Ch10),Mislabeled
+2011-04-23 21:01:56,1303592516,2574.46,oven (Ch4) + microwave (Ch11),washer_dryer (Ch10),Mislabeled
+2011-04-23 21:02:30,1303592550,5071.81,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-23 21:04:10,1303592650,329.88,refrigerator (Ch5) + lighting (Ch9),washer_dryer (Ch10),Mislabeled
+2011-04-23 21:04:18,1303592658,301.58,refrigerator (Ch5) + lighting (Ch9),washer_dryer (Ch10),Mislabeled
+2011-04-23 21:06:00,1303592760,111.83,lighting (Ch17) + lighting (Ch18),washer_dryer (Ch10),Mislabeled
+2011-04-23 21:06:39,1303592799,4967.88,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-23 21:07:15,1303592835,5343.26,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20) + washer_dryer (Ch10),Mislabeled
+2011-04-23 21:08:14,1303592894,435.34,washer_dryer (Ch10),washer_dryer (Ch10),Correct
+2011-04-23 21:11:07,1303593067,3217.43,washer_dryer (Ch20) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-23 21:11:42,1303593102,4302.31,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-23 21:12:39,1303593159,524.23,lighting (Ch9) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-23 21:15:18,1303593318,4971.54,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch10),Mislabeled
+2011-04-23 21:15:54,1303593354,5376.72,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-23 21:18:38,1303593518,2575.74,oven (Ch4) + microwave (Ch11),Unknown Noise/Standby,Mislabeled
+2011-04-23 21:19:15,1303593555,5341.09,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20) + washer_dryer (Ch10),Mislabeled
+2011-04-23 21:19:36,1303593576,420.8,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-23 21:21:07,1303593667,243.4,refrigerator (Ch5) + lighting (Ch18),refrigerator (Ch5),Mislabeled
+2011-04-23 21:21:54,1303593714,4382.98,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-23 21:22:30,1303593750,5435.02,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-23 21:25:03,1303593903,3973.46,washer_dryer (Ch20) + microwave (Ch11),Unknown Noise/Standby,Mislabeled
+2011-04-23 21:25:38,1303593938,4257.38,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-23 21:27:57,1303594077,5097.98,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-23 21:28:34,1303594114,4859.13,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-23 21:30:24,1303594224,4546.71,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-23 21:32:48,1303594368,5067.73,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-23 21:35:09,1303594509,4421.39,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-23 21:40:56,1303594856,565.6,lighting (Ch9) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-24 03:15:30,1303614930,617.5,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-24 03:15:32,1303614932,525.55,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-24 03:18:30,1303615110,1232.87,lighting (Ch18) + microwave (Ch11),microwave (Ch11),Mislabeled
+2011-04-24 03:24:44,1303615484,5674.34,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-24 03:25:29,1303615529,4961.41,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-24 03:25:55,1303615555,5245.19,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-24 03:29:46,1303615786,4085.45,oven (Ch3) + washer_dryer (Ch20),Unknown Noise/Standby,Mislabeled
+2011-04-24 03:31:07,1303615867,4974.58,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-24 03:32:37,1303615957,4173.67,oven (Ch4) + washer_dryer (Ch20),Unknown Noise/Standby,Mislabeled
+2011-04-24 03:33:59,1303616039,5715.65,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-24 03:35:31,1303616131,4566.94,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-24 03:37:04,1303616224,5064.97,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-24 03:38:42,1303616322,3412.26,dishwaser (Ch6) + washer_dryer (Ch20),Unknown Noise/Standby,Mislabeled
+2011-04-24 03:40:23,1303616423,4429.41,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-24 03:40:32,1303616432,36.63,kitchen_outlets (Ch7) + washer_dryer (Ch19),Unknown Noise/Standby,Mislabeled
+2011-04-24 03:41:44,1303616504,2883.54,oven (Ch3) + bathroom_gfi (Ch12),Unknown Noise/Standby,Mislabeled
+2011-04-24 03:43:34,1303616614,3326.32,dishwaser (Ch6) + washer_dryer (Ch20),washer_dryer (Ch20),Mislabeled
+2011-04-24 03:44:56,1303616696,5124.81,washer_dryer (Ch20) + kitchen_outlets (Ch16),lighting (Ch17),Mislabeled
+2011-04-24 03:46:52,1303616812,5124.55,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-24 03:48:05,1303616885,5239.87,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-24 03:51:13,1303617073,5192.07,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-24 03:52:17,1303617137,3693.91,washer_dryer (Ch20) + stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-24 04:06:11,1303617971,505.33,lighting (Ch18) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-24 12:01:18,1303646478,931.58,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-24 12:03:11,1303646591,916.83,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-24 12:05:53,1303646753,983.41,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-24 12:06:11,1303646771,983.36,stove (Ch14),kitchen_outlets (Ch15),Mislabeled
+2011-04-24 12:06:50,1303646810,1516.4,bathroom_gfi (Ch12),microwave (Ch11),Mislabeled
+2011-04-24 12:07:47,1303646867,893.91,refrigerator (Ch5) + dishwaser (Ch6),kitchen_outlets (Ch15),Mislabeled
+2011-04-24 12:07:59,1303646879,1059.76,kitchen_outlets (Ch8) + stove (Ch14),kitchen_outlets (Ch15),Mislabeled
+2011-04-24 12:49:44,1303649384,4922.63,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-24 12:58:31,1303649911,3464.76,dishwaser (Ch6) + washer_dryer (Ch20),washer_dryer (Ch20),Mislabeled
+2011-04-24 12:59:05,1303649945,2958.76,oven (Ch4) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-24 13:03:32,1303650212,3016.44,bathroom_gfi (Ch12) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-24 13:04:07,1303650247,5359.8,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-24 13:07:58,1303650478,4144.94,oven (Ch4) + washer_dryer (Ch20),Unknown Noise/Standby,Mislabeled
+2011-04-24 13:08:31,1303650511,5482.92,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-24 13:12:46,1303650766,3195.61,washer_dryer (Ch20) + washer_dryer (Ch10),washer_dryer (Ch20),Mislabeled
+2011-04-24 13:13:20,1303650800,4391.55,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-24 13:17:01,1303651021,3152.45,washer_dryer (Ch20) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-24 13:17:36,1303651056,5449.26,washer_dryer (Ch20) + kitchen_outlets (Ch16),refrigerator (Ch5) + washer_dryer (Ch20),Mislabeled
+2011-04-24 13:21:01,1303651261,4313.87,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-24 13:21:36,1303651296,5422.46,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-24 13:22:54,1303651374,883.51,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-24 13:23:01,1303651381,1029.37,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-24 13:23:59,1303651439,1208.61,kitchen_outlets (Ch8) + microwave (Ch11),washer_dryer (Ch20) + microwave (Ch11),Mislabeled
+2011-04-24 13:24:39,1303651479,5060.24,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-24 13:25:12,1303651512,3777.66,washer_dryer (Ch20) + kitchen_outlets (Ch15),washer_dryer (Ch20),Mislabeled
+2011-04-24 13:25:16,1303651516,63.19,lighting (Ch17),washer_dryer (Ch20),Mislabeled
+2011-04-24 13:25:21,1303651521,26.61,electric_heat (Ch13),Unknown Noise/Standby,Mislabeled
+2011-04-24 13:27:48,1303651668,523.03,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-24 13:28:42,1303651722,4895.55,washer_dryer (Ch20) + kitchen_outlets (Ch16),microwave (Ch11),Mislabeled
+2011-04-24 13:29:18,1303651758,5478.13,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-24 13:32:00,1303651920,3001.26,bathroom_gfi (Ch12) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-24 13:32:34,1303651954,3153.29,washer_dryer (Ch20) + washer_dryer (Ch10),washer_dryer (Ch20),Mislabeled
+2011-04-24 13:35:18,1303652118,4864.7,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-24 13:37:45,1303652265,4388.1,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-24 13:40:28,1303652428,3453.97,dishwaser (Ch6) + washer_dryer (Ch20),washer_dryer (Ch20),Mislabeled
+2011-04-24 13:43:37,1303652617,5381.23,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-24 13:45:45,1303652745,4791.54,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-24 13:52:26,1303653146,642.41,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-24 13:52:28,1303653148,369.42,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-24 13:52:57,1303653177,974.04,stove (Ch14),microwave (Ch11),Mislabeled
+2011-04-24 14:01:51,1303653711,308.7,refrigerator (Ch5) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-24 16:32:22,1303662742,1204.41,kitchen_outlets (Ch8) + microwave (Ch11),microwave (Ch11),Mislabeled
+2011-04-24 16:32:25,1303662745,1200.36,microwave (Ch11) + electric_heat (Ch13),microwave (Ch11),Mislabeled
+2011-04-24 16:32:40,1303662760,1104.67,kitchen_outlets (Ch8) + kitchen_outlets (Ch15),microwave (Ch11),Mislabeled
+2011-04-24 16:32:48,1303662768,1240.43,lighting (Ch17) + microwave (Ch11),Unknown Noise/Standby,Mislabeled
+2011-04-24 16:32:55,1303662775,1538.15,kitchen_outlets (Ch7) + bathroom_gfi (Ch12),microwave (Ch11),Mislabeled
+2011-04-24 16:39:31,1303663171,1418.35,oven (Ch3) + lighting (Ch18),microwave (Ch11),Mislabeled
+2011-04-24 16:39:53,1303663193,909.34,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-24 16:40:03,1303663203,1221.61,refrigerator (Ch5) + stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-24 16:40:07,1303663207,1406.41,oven (Ch4),Unknown Noise/Standby,Mislabeled
+2011-04-24 16:40:25,1303663225,93.74,kitchen_outlets (Ch8) + lighting (Ch17),microwave (Ch11),Mislabeled
+2011-04-24 16:40:34,1303663234,89.48,lighting (Ch17) + electric_heat (Ch13),Unknown Noise/Standby,Mislabeled
+2011-04-24 16:40:55,1303663255,111.88,lighting (Ch17) + lighting (Ch18),microwave (Ch11),Mislabeled
+2011-04-24 16:40:58,1303663258,297.71,refrigerator (Ch5) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-24 16:41:59,1303663319,312.94,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-24 16:42:02,1303663322,371.14,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-24 16:43:03,1303663383,610.18,dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-24 16:43:06,1303663386,655.78,dishwaser (Ch6) + washer_dryer (Ch19),Unknown Noise/Standby,Mislabeled
+2011-04-24 16:43:34,1303663414,258.09,refrigerator (Ch5) + lighting (Ch18),microwave (Ch11),Mislabeled
+2011-04-24 16:44:07,1303663447,729.12,dishwaser (Ch6) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-24 16:44:10,1303663450,752.28,dishwaser (Ch6) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-24 16:44:42,1303663482,264.17,refrigerator (Ch5) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-04-24 16:45:23,1303663523,936.06,stove (Ch14),microwave (Ch11),Mislabeled
+2011-04-24 16:45:46,1303663546,346.52,refrigerator (Ch5) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-24 16:46:47,1303663607,447.03,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-24 16:46:50,1303663610,446.24,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-24 16:47:49,1303663669,561.57,lighting (Ch9) + washer_dryer (Ch10),kitchen_outlets (Ch15),Mislabeled
+2011-04-24 16:47:54,1303663674,414.0,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-24 16:48:55,1303663735,529.42,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-24 16:48:58,1303663738,539.29,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-24 16:49:26,1303663766,98.12,lighting (Ch9) + electric_heat (Ch13),Unknown Noise/Standby,Mislabeled
+2011-04-24 16:49:30,1303663770,159.66,lighting (Ch9) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-04-24 16:51:05,1303663865,767.32,dishwaser (Ch6) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-24 16:51:35,1303663895,316.56,refrigerator (Ch5) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-24 16:51:38,1303663898,303.01,refrigerator (Ch5) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-24 16:52:39,1303663959,398.32,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-24 16:52:42,1303663962,372.79,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-24 16:53:10,1303663990,124.12,lighting (Ch9) + lighting (Ch18),microwave (Ch11),Mislabeled
+2011-04-24 16:53:26,1303664006,1204.76,kitchen_outlets (Ch8) + microwave (Ch11),kitchen_outlets (Ch16),Mislabeled
+2011-04-24 16:55:19,1303664119,203.61,refrigerator (Ch5),Unknown Noise/Standby,Mislabeled
+2011-04-24 16:55:22,1303664122,234.23,refrigerator (Ch5) + kitchen_outlets (Ch8),Unknown Noise/Standby,Mislabeled
+2011-04-24 16:56:23,1303664183,337.03,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-24 16:56:26,1303664186,318.38,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-24 16:57:27,1303664247,431.93,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-24 16:57:30,1303664250,416.03,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-24 16:58:31,1303664311,505.59,lighting (Ch18) + washer_dryer (Ch10),refrigerator (Ch5) + microwave (Ch11),Mislabeled
+2011-04-24 16:58:34,1303664314,520.87,lighting (Ch17) + washer_dryer (Ch10),refrigerator (Ch5) + microwave (Ch11),Mislabeled
+2011-04-24 16:58:42,1303664322,1045.55,washer_dryer (Ch19) + stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-24 16:59:44,1303664384,526.27,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-24 16:59:46,1303664386,750.36,dishwaser (Ch6) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-24 17:01:19,1303664479,184.13,refrigerator (Ch5),microwave (Ch11),Mislabeled
+2011-04-24 17:01:22,1303664482,207.57,refrigerator (Ch5),microwave (Ch11),Mislabeled
+2011-04-24 17:02:23,1303664543,315.19,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-24 17:02:26,1303664546,287.06,refrigerator (Ch5) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-24 17:03:27,1303664607,438.65,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-24 17:03:30,1303664610,420.19,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-24 17:04:31,1303664671,472.27,washer_dryer (Ch19) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-24 17:04:34,1303664674,446.97,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-24 17:06:07,1303664767,201.1,refrigerator (Ch5),Unknown Noise/Standby,Mislabeled
+2011-04-24 17:06:10,1303664770,204.86,refrigerator (Ch5),microwave (Ch11),Mislabeled
+2011-04-24 17:07:11,1303664831,295.45,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-24 17:08:15,1303664895,392.84,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-24 17:08:18,1303664898,352.29,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-24 17:08:46,1303664926,144.14,lighting (Ch9) + lighting (Ch17),microwave (Ch11),Mislabeled
+2011-04-24 17:09:19,1303664959,488.87,kitchen_outlets (Ch8) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-24 17:09:22,1303664962,453.58,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-24 17:10:55,1303665055,197.98,refrigerator (Ch5),microwave (Ch11),Mislabeled
+2011-04-24 17:10:58,1303665058,192.32,refrigerator (Ch5),microwave (Ch11),Mislabeled
+2011-04-24 17:11:59,1303665119,332.83,refrigerator (Ch5) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-24 17:12:02,1303665122,287.05,refrigerator (Ch5) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-24 17:13:03,1303665183,456.87,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-24 17:13:06,1303665186,411.22,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-24 17:14:07,1303665247,383.88,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-24 17:14:10,1303665250,329.85,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-24 17:14:39,1303665279,119.76,lighting (Ch17) + lighting (Ch18),microwave (Ch11),Mislabeled
+2011-04-24 17:14:42,1303665282,149.95,lighting (Ch9) + lighting (Ch17),microwave (Ch11),Mislabeled
+2011-04-24 17:15:11,1303665311,56.44,lighting (Ch18),microwave (Ch11),Mislabeled
+2011-04-24 17:15:43,1303665343,241.37,refrigerator (Ch5) + lighting (Ch18),microwave (Ch11),Mislabeled
+2011-04-24 17:15:46,1303665346,215.21,refrigerator (Ch5) + washer_dryer (Ch19),microwave (Ch11),Mislabeled
+2011-04-24 17:16:47,1303665407,329.11,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-24 17:16:50,1303665410,275.75,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-24 17:17:51,1303665471,405.06,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-24 17:17:54,1303665474,357.11,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-24 17:18:55,1303665535,394.77,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-24 17:18:58,1303665538,343.69,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-24 17:19:27,1303665567,128.08,lighting (Ch9) + lighting (Ch18),microwave (Ch11),Mislabeled
+2011-04-24 17:19:30,1303665570,138.89,lighting (Ch9) + lighting (Ch17),microwave (Ch11),Mislabeled
+2011-04-24 17:20:27,1303665627,955.74,stove (Ch14),bathroom_gfi (Ch12),Mislabeled
+2011-04-24 17:20:31,1303665631,495.26,lighting (Ch18) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-24 17:20:34,1303665634,420.88,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-24 17:21:35,1303665695,613.67,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-24 17:21:38,1303665698,538.82,lighting (Ch9) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-24 17:22:39,1303665759,703.4,dishwaser (Ch6) + lighting (Ch17),microwave (Ch11),Mislabeled
+2011-04-24 17:22:42,1303665762,625.29,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-24 17:23:43,1303665823,650.75,refrigerator (Ch5) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-24 17:23:46,1303665826,578.81,lighting (Ch9) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-24 17:24:25,1303665865,1130.89,lighting (Ch18) + kitchen_outlets (Ch15),microwave (Ch11) + bathroom_gfi (Ch12) + electric_heat (Ch13),Mislabeled
+2011-04-24 17:25:19,1303665919,252.13,refrigerator (Ch5) + lighting (Ch18),microwave (Ch11),Mislabeled
+2011-04-24 17:25:22,1303665922,197.48,refrigerator (Ch5),microwave (Ch11),Mislabeled
+2011-04-24 17:26:23,1303665983,339.17,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-24 17:26:26,1303665986,279.74,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-24 17:27:27,1303666047,427.42,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-24 17:27:30,1303666050,374.51,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-24 17:28:31,1303666111,369.1,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-24 17:28:34,1303666114,311.44,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-24 17:29:03,1303666143,137.77,lighting (Ch9) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-04-24 17:29:06,1303666146,145.34,lighting (Ch9) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-04-24 17:30:07,1303666207,279.69,refrigerator (Ch5) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-24 17:30:10,1303666210,228.62,refrigerator (Ch5) + kitchen_outlets (Ch8),microwave (Ch11),Mislabeled
+2011-04-24 17:31:11,1303666271,371.57,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-24 17:31:43,1303666303,85.99,kitchen_outlets (Ch7) + lighting (Ch17),microwave (Ch11),Mislabeled
+2011-04-24 17:32:15,1303666335,456.55,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-24 17:32:18,1303666338,397.42,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-24 17:33:19,1303666399,351.15,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-24 17:33:22,1303666402,298.76,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-24 17:33:58,1303666438,1109.27,kitchen_outlets (Ch8) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-24 17:38:55,1303666735,1568.0,lighting (Ch18) + bathroom_gfi (Ch12),Unknown Noise/Standby,Mislabeled
+2011-04-24 17:42:16,1303666936,596.86,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-24 17:42:37,1303666957,642.45,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-24 17:42:49,1303666969,1468.27,oven (Ch4) + lighting (Ch18),microwave (Ch11),Mislabeled
+2011-04-24 17:42:59,1303666979,1309.83,refrigerator (Ch5) + kitchen_outlets (Ch15),microwave (Ch11),Mislabeled
+2011-04-24 17:44:26,1303667066,913.37,refrigerator (Ch5) + dishwaser (Ch6),refrigerator (Ch5) + microwave (Ch11),Mislabeled
+2011-04-24 17:44:46,1303667086,677.21,dishwaser (Ch6) + kitchen_outlets (Ch8),microwave (Ch11),Mislabeled
+2011-04-24 17:45:17,1303667117,397.05,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-24 17:45:20,1303667120,391.78,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-24 17:45:55,1303667155,1371.9,refrigerator (Ch5) + microwave (Ch11),microwave (Ch11),Mislabeled
+2011-04-24 17:58:07,1303667887,3827.12,washer_dryer (Ch20) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-24 18:03:20,1303668200,2138.67,dishwaser (Ch6) + bathroom_gfi (Ch12),Unknown Noise/Standby,Mislabeled
+2011-04-24 18:06:22,1303668382,4161.63,oven (Ch4) + washer_dryer (Ch20),oven (Ch3) + oven (Ch4),Mislabeled
+2011-04-24 18:07:28,1303668448,2370.99,oven (Ch3) + stove (Ch14),oven (Ch3) + oven (Ch4),Mislabeled
+2011-04-24 18:09:25,1303668565,2119.02,stove (Ch14) + kitchen_outlets (Ch15),oven (Ch3) + oven (Ch4),Mislabeled
+2011-04-24 18:11:37,1303668697,2418.56,oven (Ch3) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-24 18:13:05,1303668785,449.62,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-24 18:13:07,1303668787,771.84,dishwaser (Ch6) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-24 18:14:46,1303668886,2603.74,kitchen_outlets (Ch15) + kitchen_outlets (Ch16),oven (Ch3) + oven (Ch4),Mislabeled
+2011-04-24 18:16:25,1303668985,3581.96,washer_dryer (Ch20) + stove (Ch14),oven (Ch3) + oven (Ch4) + refrigerator (Ch5),Mislabeled
+2011-04-24 18:18:05,1303669085,1271.34,refrigerator (Ch5) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-24 18:18:38,1303669118,2246.77,microwave (Ch11) + kitchen_outlets (Ch15),oven (Ch3) + oven (Ch4),Mislabeled
+2011-04-24 18:20:11,1303669211,3905.23,washer_dryer (Ch20) + microwave (Ch11),oven (Ch3) + oven (Ch4),Mislabeled
+2011-04-24 18:23:54,1303669434,3640.66,washer_dryer (Ch20) + stove (Ch14),oven (Ch3) + oven (Ch4),Mislabeled
+2011-04-24 18:25:38,1303669538,3920.63,washer_dryer (Ch20) + microwave (Ch11),oven (Ch3) + oven (Ch4),Mislabeled
+2011-04-24 18:26:39,1303669599,1376.92,refrigerator (Ch5) + microwave (Ch11),microwave (Ch11),Mislabeled
+2011-04-24 18:28:42,1303669722,2867.01,oven (Ch3) + bathroom_gfi (Ch12),oven (Ch3) + oven (Ch4),Mislabeled
+2011-04-24 18:29:38,1303669778,1170.3,microwave (Ch11),Unknown Noise/Standby,Mislabeled
+2011-04-24 18:29:47,1303669787,485.53,kitchen_outlets (Ch8) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-24 18:31:02,1303669862,840.04,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-24 18:31:12,1303669872,583.99,dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-24 18:31:59,1303669919,1077.45,kitchen_outlets (Ch15),microwave (Ch11),Mislabeled
+2011-04-24 18:33:51,1303670031,2501.66,oven (Ch4) + kitchen_outlets (Ch15),oven (Ch3) + oven (Ch4),Mislabeled
+2011-04-24 18:39:40,1303670380,670.93,dishwaser (Ch6) + kitchen_outlets (Ch8),microwave (Ch11),Mislabeled
+2011-04-24 18:39:42,1303670382,638.02,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-24 18:40:40,1303670440,842.15,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-24 20:01:52,1303675312,148.3,lighting (Ch9) + lighting (Ch17),dishwaser (Ch6),Mislabeled
+2011-04-24 20:01:57,1303675317,111.66,lighting (Ch17) + lighting (Ch18),dishwaser (Ch6),Mislabeled
+2011-04-24 20:04:36,1303675476,119.6,lighting (Ch17) + lighting (Ch18),dishwaser (Ch6),Mislabeled
+2011-04-24 20:05:06,1303675506,178.98,refrigerator (Ch5),Unknown Noise/Standby,Mislabeled
+2011-04-24 20:09:37,1303675777,115.32,lighting (Ch17) + lighting (Ch18),dishwaser (Ch6),Mislabeled
+2011-04-24 20:10:06,1303675806,156.46,lighting (Ch9) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-04-24 20:17:38,1303676258,1035.5,stove (Ch14),dishwaser (Ch6),Mislabeled
+2011-04-24 20:19:37,1303676377,563.86,lighting (Ch9) + washer_dryer (Ch10),dishwaser (Ch6),Mislabeled
+2011-04-24 20:19:53,1303676393,851.53,refrigerator (Ch5) + dishwaser (Ch6),dishwaser (Ch6),Mislabeled
+2011-04-24 20:22:52,1303676572,1056.97,kitchen_outlets (Ch8) + stove (Ch14),dishwaser (Ch6),Mislabeled
+2011-04-24 20:23:08,1303676588,745.81,dishwaser (Ch6) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-04-24 20:25:29,1303676729,202.14,refrigerator (Ch5),refrigerator (Ch5),Correct
+2011-04-24 20:26:07,1303676767,856.91,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-24 20:26:21,1303676781,305.79,refrigerator (Ch5) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-04-24 20:26:23,1303676783,795.47,refrigerator (Ch5) + dishwaser (Ch6),dishwaser (Ch6),Mislabeled
+2011-04-24 20:47:22,1303678042,527.6,lighting (Ch9) + washer_dryer (Ch10),dishwaser (Ch6),Mislabeled
+2011-04-24 20:49:22,1303678162,135.8,lighting (Ch9) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-04-24 20:49:36,1303678176,216.41,refrigerator (Ch5) + washer_dryer (Ch19),dishwaser (Ch6),Mislabeled
+2011-04-24 20:55:36,1303678536,151.08,lighting (Ch9) + lighting (Ch17),dishwaser (Ch6),Mislabeled
+2011-04-24 20:55:51,1303678551,215.93,refrigerator (Ch5) + washer_dryer (Ch19),dishwaser (Ch6),Mislabeled
+2011-04-24 20:56:37,1303678597,195.27,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-04-24 20:56:51,1303678611,214.64,refrigerator (Ch5) + washer_dryer (Ch19),dishwaser (Ch6),Mislabeled
+2011-04-24 20:57:37,1303678657,138.33,lighting (Ch9) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-04-24 20:57:51,1303678671,212.02,refrigerator (Ch5) + washer_dryer (Ch19),dishwaser (Ch6),Mislabeled
+2011-04-24 20:58:36,1303678716,144.03,lighting (Ch9) + lighting (Ch17),dishwaser (Ch6),Mislabeled
+2011-04-24 20:58:51,1303678731,212.92,refrigerator (Ch5) + washer_dryer (Ch19),dishwaser (Ch6),Mislabeled
+2011-04-24 20:59:11,1303678751,128.88,lighting (Ch9) + lighting (Ch18),refrigerator (Ch5),Mislabeled
+2011-04-24 20:59:37,1303678777,190.78,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-04-24 20:59:51,1303678791,209.48,refrigerator (Ch5) + washer_dryer (Ch19),Unknown Noise/Standby,Mislabeled
+2011-04-24 21:08:58,1303679338,505.66,lighting (Ch18) + washer_dryer (Ch10),dishwaser (Ch6),Mislabeled
+2011-04-24 21:25:56,1303680356,795.88,refrigerator (Ch5) + dishwaser (Ch6),dishwaser (Ch6),Mislabeled
+2011-04-24 21:36:10,1303680970,603.18,dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-24 21:39:10,1303681150,1097.33,electric_heat (Ch13) + kitchen_outlets (Ch15),microwave (Ch11),Mislabeled
+2011-04-24 21:43:26,1303681406,553.05,lighting (Ch9) + washer_dryer (Ch10),dishwaser (Ch6),Mislabeled
+2011-04-24 21:50:27,1303681827,380.59,washer_dryer (Ch10),dishwaser (Ch6),Mislabeled
+2011-04-24 23:43:15,1303688595,541.76,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-24 23:43:18,1303688598,607.46,dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-24 23:43:56,1303688636,799.71,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-25 00:31:08,1303691468,1146.08,lighting (Ch9) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-25 00:33:23,1303691603,1284.37,refrigerator (Ch5) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-25 00:33:31,1303691611,1032.44,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-25 00:35:04,1303691704,1453.29,oven (Ch4) + kitchen_outlets (Ch8),Unknown Noise/Standby,Mislabeled
+2011-04-25 00:48:11,1303692491,479.99,kitchen_outlets (Ch8) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-25 00:48:14,1303692494,496.39,lighting (Ch18) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-25 00:48:41,1303692521,1017.15,stove (Ch14),microwave (Ch11),Mislabeled
+2011-04-25 09:04:39,1303722279,218.76,refrigerator (Ch5) + washer_dryer (Ch19),refrigerator (Ch5),Mislabeled
+2011-04-25 10:28:05,1303727285,1446.94,oven (Ch4) + kitchen_outlets (Ch8),Unknown Noise/Standby,Mislabeled
+2011-04-25 10:31:46,1303727506,837.84,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-25 11:17:01,1303730221,525.93,lighting (Ch9) + washer_dryer (Ch10),kitchen_outlets (Ch15),Mislabeled
+2011-04-25 11:17:58,1303730278,305.05,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-25 11:18:01,1303730281,1012.68,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-25 11:18:58,1303730338,987.02,stove (Ch14),microwave (Ch11),Mislabeled
+2011-04-25 11:21:19,1303730479,813.27,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-25 11:21:49,1303730509,734.92,dishwaser (Ch6) + lighting (Ch9),kitchen_outlets (Ch15),Mislabeled
+2011-04-25 11:23:17,1303730597,786.98,refrigerator (Ch5) + dishwaser (Ch6),refrigerator (Ch5),Mislabeled
+2011-04-25 11:23:21,1303730601,1036.25,stove (Ch14),refrigerator (Ch5) + kitchen_outlets (Ch15),Mislabeled
+2011-04-25 11:23:25,1303730605,1020.85,stove (Ch14),kitchen_outlets (Ch15),Mislabeled
+2011-04-25 11:24:21,1303730661,522.1,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-25 11:24:24,1303730664,537.0,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-25 11:25:22,1303730722,1466.91,oven (Ch4) + lighting (Ch18),Unknown Noise/Standby,Mislabeled
+2011-04-25 11:28:42,1303730922,426.08,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-25 11:28:45,1303730925,482.67,kitchen_outlets (Ch8) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-25 11:29:33,1303730973,1337.48,oven (Ch3),Unknown Noise/Standby,Mislabeled
+2011-04-25 12:03:45,1303733025,1390.37,oven (Ch3) + kitchen_outlets (Ch8),bathroom_gfi (Ch12),Mislabeled
+2011-04-25 12:06:10,1303733170,817.33,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-25 12:07:34,1303733254,560.81,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-25 12:07:36,1303733256,444.71,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-25 12:08:54,1303733334,1320.57,oven (Ch3),Unknown Noise/Standby,Mislabeled
+2011-04-25 12:10:12,1303733412,1090.55,washer_dryer (Ch19) + kitchen_outlets (Ch15),microwave (Ch11),Mislabeled
+2011-04-25 12:10:14,1303733414,366.6,washer_dryer (Ch10),refrigerator (Ch5),Mislabeled
+2011-04-25 12:12:11,1303733531,1179.51,microwave (Ch11),Unknown Noise/Standby,Mislabeled
+2011-04-25 16:25:40,1303748740,629.56,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-25 16:26:09,1303748769,983.13,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-25 23:04:02,1303772642,531.02,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-25 23:04:05,1303772645,591.3,dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-25 23:04:13,1303772653,1366.7,oven (Ch3),microwave (Ch11),Mislabeled
+2011-04-25 23:04:35,1303772675,906.75,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-25 23:04:45,1303772685,838.4,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-25 23:05:17,1303772717,1445.32,oven (Ch4) + kitchen_outlets (Ch8),microwave (Ch11),Mislabeled
+2011-04-25 23:05:37,1303772737,598.69,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-25 23:05:49,1303772749,963.81,stove (Ch14),microwave (Ch11),Mislabeled
+2011-04-25 23:06:21,1303772781,501.94,lighting (Ch18) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-25 23:06:23,1303772783,981.75,stove (Ch14),microwave (Ch11),Mislabeled
+2011-04-25 23:06:39,1303772799,1398.36,oven (Ch3) + kitchen_outlets (Ch8),Unknown Noise/Standby,Mislabeled
+2011-04-25 23:06:55,1303772815,853.68,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-25 23:07:11,1303772831,1069.08,kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-25 23:07:25,1303772845,592.31,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-25 23:07:43,1303772863,1141.15,lighting (Ch17) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-25 23:07:59,1303772879,908.3,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-25 23:08:15,1303772895,1164.44,microwave (Ch11),microwave (Ch11),Correct
+2011-04-25 23:08:30,1303772910,595.25,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-25 23:08:47,1303772927,1475.75,oven (Ch4) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-04-25 23:09:03,1303772943,904.11,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-25 23:09:19,1303772959,1254.76,lighting (Ch9) + microwave (Ch11),microwave (Ch11),Mislabeled
+2011-04-25 23:11:57,1303773117,511.95,lighting (Ch18) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-25 23:12:00,1303773120,865.9,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-25 23:12:09,1303773129,1090.41,washer_dryer (Ch19) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-25 23:12:31,1303773151,886.72,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-25 23:12:41,1303773161,1450.73,oven (Ch4) + kitchen_outlets (Ch8),Unknown Noise/Standby,Mislabeled
+2011-04-25 23:13:03,1303773183,609.15,dishwaser (Ch6),refrigerator (Ch5) + microwave (Ch11),Mislabeled
+2011-04-25 23:13:13,1303773193,1253.28,lighting (Ch9) + microwave (Ch11),Unknown Noise/Standby,Mislabeled
+2011-04-25 23:13:35,1303773215,751.52,dishwaser (Ch6) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-25 23:13:44,1303773224,731.26,dishwaser (Ch6) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-25 23:14:17,1303773257,1324.3,oven (Ch3),Unknown Noise/Standby,Mislabeled
+2011-04-25 23:14:37,1303773277,950.55,stove (Ch14),microwave (Ch11),Mislabeled
+2011-04-25 23:14:49,1303773289,824.1,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-25 23:15:11,1303773311,873.98,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-25 23:15:21,1303773321,1417.06,oven (Ch3) + lighting (Ch18),microwave (Ch11),Mislabeled
+2011-04-25 23:15:42,1303773342,599.77,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-25 23:15:53,1303773353,962.67,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-26 00:17:10,1303777030,672.71,dishwaser (Ch6) + kitchen_outlets (Ch8),Unknown Noise/Standby,Mislabeled
+2011-04-26 00:17:12,1303777032,627.46,dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-26 00:20:09,1303777209,1426.67,oven (Ch3) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-04-26 00:32:58,1303777978,174.9,refrigerator (Ch5),dishwaser (Ch6) + kitchen_outlets (Ch8),Mislabeled
+2011-04-26 00:33:04,1303777984,153.01,lighting (Ch9) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-04-26 00:35:32,1303778132,464.76,washer_dryer (Ch19) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-26 00:35:35,1303778135,489.88,kitchen_outlets (Ch8) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-26 00:36:32,1303778192,971.18,stove (Ch14),microwave (Ch11),Mislabeled
+2011-04-26 00:41:13,1303778473,224.49,refrigerator (Ch5) + electric_heat (Ch13),dishwaser (Ch6),Mislabeled
+2011-04-26 00:41:35,1303778495,98.03,lighting (Ch9) + electric_heat (Ch13),refrigerator (Ch5) + kitchen_outlets (Ch8),Mislabeled
+2011-04-26 00:48:45,1303778925,975.91,stove (Ch14),dishwaser (Ch6),Mislabeled
+2011-04-26 00:50:44,1303779044,969.01,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-26 00:51:00,1303779060,852.74,refrigerator (Ch5) + dishwaser (Ch6),dishwaser (Ch6),Mislabeled
+2011-04-26 00:53:59,1303779239,693.08,dishwaser (Ch6) + lighting (Ch18),dishwaser (Ch6),Mislabeled
+2011-04-26 00:54:15,1303779255,843.65,refrigerator (Ch5) + dishwaser (Ch6),dishwaser (Ch6),Mislabeled
+2011-04-26 00:57:14,1303779434,1054.24,electric_heat (Ch13) + stove (Ch14),dishwaser (Ch6) + kitchen_outlets (Ch8),Mislabeled
+2011-04-26 00:57:30,1303779450,628.89,dishwaser (Ch6),dishwaser (Ch6),Correct
+2011-04-26 01:21:59,1303780919,739.53,dishwaser (Ch6) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-04-26 01:30:13,1303781413,185.66,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-04-26 01:30:27,1303781427,195.45,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-04-26 01:31:13,1303781473,154.02,lighting (Ch9) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-04-26 01:31:27,1303781487,194.17,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-04-26 01:32:12,1303781532,105.41,kitchen_outlets (Ch8) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-26 01:32:28,1303781548,158.6,lighting (Ch9) + lighting (Ch17),dishwaser (Ch6),Mislabeled
+2011-04-26 01:33:13,1303781593,192.87,refrigerator (Ch5),Unknown Noise/Standby,Mislabeled
+2011-04-26 01:33:27,1303781607,197.37,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-04-26 01:34:13,1303781653,144.12,lighting (Ch9) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-04-26 01:34:27,1303781667,195.6,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-04-26 01:43:34,1303782214,671.64,dishwaser (Ch6) + kitchen_outlets (Ch8),dishwaser (Ch6),Mislabeled
+2011-04-26 02:03:56,1303783436,501.23,lighting (Ch18) + washer_dryer (Ch10),dishwaser (Ch6),Mislabeled
+2011-04-26 02:21:27,1303784487,970.93,stove (Ch14),dishwaser (Ch6),Mislabeled
+2011-04-26 02:28:27,1303784907,484.99,kitchen_outlets (Ch8) + washer_dryer (Ch10),dishwaser (Ch6),Mislabeled
+2011-04-26 11:28:03,1303817283,465.27,washer_dryer (Ch19) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-26 11:28:06,1303817286,530.23,lighting (Ch9) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-26 11:29:04,1303817344,1402.32,oven (Ch4),microwave (Ch11),Mislabeled
+2011-04-26 11:29:45,1303817385,462.02,washer_dryer (Ch19) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-26 11:29:48,1303817388,503.29,lighting (Ch18) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-26 11:32:46,1303817566,1075.65,kitchen_outlets (Ch15),microwave (Ch11),Mislabeled
+2011-04-26 11:32:52,1303817572,1521.27,bathroom_gfi (Ch12),Unknown Noise/Standby,Mislabeled
+2011-04-26 11:33:03,1303817583,473.56,kitchen_outlets (Ch7) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-26 11:33:06,1303817586,581.33,lighting (Ch9) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-26 11:35:03,1303817703,1269.48,refrigerator (Ch5) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-26 11:35:21,1303817721,1264.16,refrigerator (Ch5) + kitchen_outlets (Ch15),kitchen_outlets (Ch16),Mislabeled
+2011-04-26 11:36:06,1303817766,895.43,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-26 11:37:38,1303817858,1378.74,oven (Ch3) + washer_dryer (Ch19),Unknown Noise/Standby,Mislabeled
+2011-04-26 11:40:38,1303818038,490.12,kitchen_outlets (Ch8) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-26 11:40:40,1303818040,459.74,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-26 11:42:37,1303818157,766.76,dishwaser (Ch6) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-26 12:05:32,1303819532,531.09,lighting (Ch9) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-26 12:10:37,1303819837,798.7,refrigerator (Ch5) + dishwaser (Ch6),kitchen_outlets (Ch15),Mislabeled
+2011-04-26 12:12:17,1303819937,810.38,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-26 12:12:29,1303819949,725.17,dishwaser (Ch6) + lighting (Ch9),kitchen_outlets (Ch15),Mislabeled
+2011-04-26 12:15:59,1303820159,949.99,stove (Ch14),bathroom_gfi (Ch12),Mislabeled
+2011-04-26 12:20:50,1303820450,1161.2,microwave (Ch11),Unknown Noise/Standby,Mislabeled
+2011-04-26 12:22:22,1303820542,821.83,refrigerator (Ch5) + dishwaser (Ch6),bathroom_gfi (Ch12),Mislabeled
+2011-04-26 12:23:25,1303820605,991.19,stove (Ch14),bathroom_gfi (Ch12),Mislabeled
+2011-04-26 12:42:41,1303821761,504.93,lighting (Ch18) + washer_dryer (Ch10),refrigerator (Ch5) + microwave (Ch11),Mislabeled
+2011-04-26 12:42:44,1303821764,490.19,kitchen_outlets (Ch8) + washer_dryer (Ch10),refrigerator (Ch5) + microwave (Ch11),Mislabeled
+2011-04-26 12:43:41,1303821821,868.14,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-26 12:46:50,1303822010,519.52,lighting (Ch17) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-26 12:46:53,1303822013,523.16,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-26 12:47:50,1303822070,1295.68,refrigerator (Ch5) + kitchen_outlets (Ch15),microwave (Ch11),Mislabeled
+2011-04-26 13:42:55,1303825375,273.43,refrigerator (Ch5) + lighting (Ch9),lighting (Ch9),Mislabeled
+2011-04-26 14:26:43,1303828003,536.61,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-26 14:26:45,1303828005,938.96,stove (Ch14),microwave (Ch11),Mislabeled
+2011-04-26 14:29:43,1303828183,1470.76,oven (Ch4) + lighting (Ch18),Unknown Noise/Standby,Mislabeled
+2011-04-26 14:32:00,1303828320,182.67,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-04-26 14:32:06,1303828326,142.44,lighting (Ch9) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-04-26 14:32:12,1303828332,93.04,lighting (Ch9) + washer_dryer (Ch19),Unknown Noise/Standby,Mislabeled
+2011-04-26 14:32:45,1303828365,211.77,refrigerator (Ch5) + washer_dryer (Ch19),dishwaser (Ch6),Mislabeled
+2011-04-26 14:38:16,1303828696,212.77,refrigerator (Ch5) + washer_dryer (Ch19),dishwaser (Ch6),Mislabeled
+2011-04-26 14:38:45,1303828725,213.03,refrigerator (Ch5) + washer_dryer (Ch19),dishwaser (Ch6),Mislabeled
+2011-04-26 14:43:52,1303829032,942.15,stove (Ch14),dishwaser (Ch6),Mislabeled
+2011-04-26 14:46:36,1303829196,1080.33,lighting (Ch18) + stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-26 14:46:52,1303829212,854.76,refrigerator (Ch5) + dishwaser (Ch6),dishwaser (Ch6),Mislabeled
+2011-04-26 14:49:51,1303829391,856.23,refrigerator (Ch5) + dishwaser (Ch6),dishwaser (Ch6),Mislabeled
+2011-04-26 14:53:06,1303829586,653.79,refrigerator (Ch5) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-26 14:54:21,1303829661,142.96,lighting (Ch9) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-04-26 14:54:36,1303829676,215.4,refrigerator (Ch5) + washer_dryer (Ch19),Unknown Noise/Standby,Mislabeled
+2011-04-26 14:55:21,1303829721,147.96,lighting (Ch9) + lighting (Ch17),dishwaser (Ch6),Mislabeled
+2011-04-26 14:55:35,1303829735,216.16,refrigerator (Ch5) + washer_dryer (Ch19),dishwaser (Ch6),Mislabeled
+2011-04-26 14:56:21,1303829781,190.32,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-04-26 14:56:35,1303829795,210.28,refrigerator (Ch5) + washer_dryer (Ch19),dishwaser (Ch6),Mislabeled
+2011-04-26 14:57:21,1303829841,132.86,lighting (Ch9) + lighting (Ch17),dishwaser (Ch6),Mislabeled
+2011-04-26 14:57:36,1303829856,212.67,refrigerator (Ch5) + washer_dryer (Ch19),dishwaser (Ch6),Mislabeled
+2011-04-26 15:03:42,1303830222,859.8,refrigerator (Ch5) + dishwaser (Ch6),dishwaser (Ch6),Mislabeled
+2011-04-26 15:17:16,1303831036,523.44,lighting (Ch9) + washer_dryer (Ch10),dishwaser (Ch6),Mislabeled
+2011-04-26 15:34:47,1303832087,737.22,dishwaser (Ch6) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-04-26 15:47:46,1303832866,273.64,refrigerator (Ch5) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-26 15:49:17,1303832957,505.84,lighting (Ch18) + washer_dryer (Ch10),dishwaser (Ch6),Mislabeled
+2011-04-26 16:00:46,1303833646,244.7,refrigerator (Ch5) + lighting (Ch18),dishwaser (Ch6),Mislabeled
+2011-04-26 22:10:55,1303855855,279.54,refrigerator (Ch5) + lighting (Ch9),refrigerator (Ch5),Mislabeled
+2011-04-26 23:27:43,1303860463,559.49,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-26 23:27:46,1303860466,417.93,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-26 23:30:43,1303860643,1128.26,lighting (Ch18) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-27 01:52:37,1303869157,586.09,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-27 01:52:59,1303869179,1323.38,oven (Ch3),microwave (Ch11),Mislabeled
+2011-04-27 01:53:03,1303869183,596.0,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-27 01:55:43,1303869343,1000.25,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-27 10:38:51,1303900731,887.3,refrigerator (Ch5) + dishwaser (Ch6),bathroom_gfi (Ch12),Mislabeled
+2011-04-27 10:42:40,1303900960,1087.36,washer_dryer (Ch19) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-27 10:44:06,1303901046,1312.05,refrigerator (Ch5) + kitchen_outlets (Ch15),bathroom_gfi (Ch12),Mislabeled
+2011-04-27 10:44:47,1303901087,944.62,stove (Ch14),bathroom_gfi (Ch12),Mislabeled
+2011-04-27 11:25:10,1303903510,628.75,dishwaser (Ch6),kitchen_outlets (Ch15),Mislabeled
+2011-04-27 11:25:58,1303903558,319.73,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-27 11:26:01,1303903561,1085.75,lighting (Ch18) + stove (Ch14),microwave (Ch11),Mislabeled
+2011-04-27 11:26:58,1303903618,956.87,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-27 11:28:38,1303903718,309.64,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-27 11:28:40,1303903720,769.9,dishwaser (Ch6) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-27 11:30:37,1303903837,1367.26,oven (Ch3),microwave (Ch11),Mislabeled
+2011-04-27 11:30:48,1303903848,964.12,stove (Ch14),kitchen_outlets (Ch15),Mislabeled
+2011-04-27 11:30:54,1303903854,599.07,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-27 11:30:57,1303903857,544.97,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-27 11:31:54,1303903914,1005.9,stove (Ch14),microwave (Ch11),Mislabeled
+2011-04-27 11:32:16,1303903936,900.22,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-27 11:32:28,1303903948,1002.69,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-27 11:33:16,1303903996,592.55,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-27 11:33:19,1303903999,394.04,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-27 11:33:36,1303904016,1341.3,oven (Ch3),Unknown Noise/Standby,Mislabeled
+2011-04-27 12:38:43,1303907923,1206.56,kitchen_outlets (Ch8) + microwave (Ch11),bathroom_gfi (Ch12),Mislabeled
+2011-04-27 12:40:30,1303908030,1389.96,oven (Ch3) + kitchen_outlets (Ch8),bathroom_gfi (Ch12),Mislabeled
+2011-04-27 12:42:36,1303908156,630.99,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-04-27 12:42:39,1303908159,391.35,washer_dryer (Ch10),refrigerator (Ch5) + microwave (Ch11),Mislabeled
+2011-04-28 01:48:12,1303955292,553.04,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-28 01:48:14,1303955294,363.67,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-28 01:48:16,1303955296,310.66,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-28 01:51:13,1303955473,1266.52,refrigerator (Ch5) + kitchen_outlets (Ch15),microwave (Ch11),Mislabeled
+2011-04-30 03:18:23,1304133503,199.91,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-04-30 03:18:28,1304133508,132.27,lighting (Ch9) + lighting (Ch18),dishwaser (Ch6),Mislabeled
+2011-04-30 03:21:08,1304133668,155.72,lighting (Ch9) + lighting (Ch17),dishwaser (Ch6),Mislabeled
+2011-04-30 03:21:37,1304133697,152.08,lighting (Ch9) + lighting (Ch17),refrigerator (Ch5) + dishwaser (Ch6),Mislabeled
+2011-04-30 03:26:08,1304133968,143.83,lighting (Ch9) + lighting (Ch17),dishwaser (Ch6),Mislabeled
+2011-04-30 03:26:37,1304133997,273.14,refrigerator (Ch5) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-04-30 03:34:09,1304134449,927.72,refrigerator (Ch5) + dishwaser (Ch6),dishwaser (Ch6),Mislabeled
+2011-04-30 03:36:08,1304134568,1115.31,lighting (Ch18) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-30 03:36:24,1304134584,827.89,refrigerator (Ch5) + dishwaser (Ch6),dishwaser (Ch6),Mislabeled
+2011-04-30 03:39:23,1304134763,807.65,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-30 03:39:37,1304134777,325.54,refrigerator (Ch5) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-04-30 03:39:39,1304134779,669.19,dishwaser (Ch6) + kitchen_outlets (Ch8),dishwaser (Ch6),Mislabeled
+2011-04-30 03:42:37,1304134957,877.81,refrigerator (Ch5) + dishwaser (Ch6),dishwaser (Ch6),Mislabeled
+2011-04-30 03:42:53,1304134973,748.19,dishwaser (Ch6) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-04-30 04:07:47,1304136467,908.04,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-30 04:09:46,1304136586,209.64,refrigerator (Ch5) + washer_dryer (Ch19),Unknown Noise/Standby,Mislabeled
+2011-04-30 04:10:01,1304136601,222.9,refrigerator (Ch5) + electric_heat (Ch13),dishwaser (Ch6),Mislabeled
+2011-04-30 04:16:02,1304136962,190.51,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-04-30 04:16:16,1304136976,221.68,refrigerator (Ch5) + kitchen_outlets (Ch7),dishwaser (Ch6),Mislabeled
+2011-04-30 04:17:02,1304137022,135.39,lighting (Ch9) + lighting (Ch17),dishwaser (Ch6),Mislabeled
+2011-04-30 04:17:16,1304137036,223.54,refrigerator (Ch5) + electric_heat (Ch13),dishwaser (Ch6),Mislabeled
+2011-04-30 04:18:01,1304137081,182.0,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-04-30 04:18:16,1304137096,223.23,refrigerator (Ch5) + electric_heat (Ch13),dishwaser (Ch6),Mislabeled
+2011-04-30 04:19:02,1304137142,191.25,refrigerator (Ch5),Unknown Noise/Standby,Mislabeled
+2011-04-30 04:19:16,1304137156,221.55,refrigerator (Ch5) + kitchen_outlets (Ch7),dishwaser (Ch6),Mislabeled
+2011-04-30 04:20:02,1304137202,131.96,lighting (Ch9) + lighting (Ch18),Unknown Noise/Standby,Mislabeled
+2011-04-30 04:20:16,1304137216,222.15,refrigerator (Ch5) + kitchen_outlets (Ch7),dishwaser (Ch6),Mislabeled
+2011-04-30 04:29:23,1304137763,979.02,stove (Ch14),dishwaser (Ch6),Mislabeled
+2011-04-30 04:48:48,1304138928,652.23,refrigerator (Ch5) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-30 04:58:47,1304139527,68.71,lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-04-30 04:58:52,1304139532,203.24,refrigerator (Ch5),Unknown Noise/Standby,Mislabeled
+2011-04-30 04:59:30,1304139570,96.42,lighting (Ch9) + electric_heat (Ch13),refrigerator (Ch5),Mislabeled
+2011-04-30 05:06:18,1304139978,1019.53,stove (Ch14),dishwaser (Ch6),Mislabeled
+2011-04-30 05:12:18,1304140338,198.71,refrigerator (Ch5),Unknown Noise/Standby,Mislabeled
+2011-04-30 05:13:18,1304140398,295.63,refrigerator (Ch5) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-04-30 05:19:17,1304140757,333.11,refrigerator (Ch5) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-04-30 11:24:39,1304162679,713.52,dishwaser (Ch6) + lighting (Ch9),kitchen_outlets (Ch15),Mislabeled
+2011-04-30 11:27:03,1304162823,298.93,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-30 11:27:06,1304162826,740.33,dishwaser (Ch6) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-30 11:28:04,1304162884,1032.27,stove (Ch14),microwave (Ch11),Mislabeled
+2011-04-30 11:29:37,1304162977,278.19,refrigerator (Ch5) + lighting (Ch9),refrigerator (Ch5) + microwave (Ch11),Mislabeled
+2011-04-30 11:29:40,1304162980,950.24,stove (Ch14),refrigerator (Ch5) + microwave (Ch11),Mislabeled
+2011-04-30 11:29:57,1304162997,971.68,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-30 11:30:38,1304163038,1292.05,refrigerator (Ch5) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-30 12:55:38,1304168138,570.72,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-30 12:55:41,1304168141,647.64,refrigerator (Ch5) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-30 12:57:38,1304168258,1533.96,washer_dryer (Ch19) + bathroom_gfi (Ch12),microwave (Ch11),Mislabeled
+2011-04-30 12:59:30,1304168370,576.73,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-30 12:59:33,1304168373,358.7,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-04-30 13:00:30,1304168430,1050.16,kitchen_outlets (Ch7) + stove (Ch14),microwave (Ch11),Mislabeled
+2011-04-30 13:03:08,1304168588,557.34,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-30 13:03:11,1304168591,375.25,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-30 13:04:08,1304168648,1321.34,oven (Ch3),microwave (Ch11),Mislabeled
+2011-04-30 14:06:29,1304172389,1329.52,oven (Ch3),bathroom_gfi (Ch12),Mislabeled
+2011-04-30 14:11:36,1304172696,1441.8,oven (Ch4) + kitchen_outlets (Ch8),bathroom_gfi (Ch12),Mislabeled
+2011-04-30 15:12:49,1304176369,680.75,dishwaser (Ch6) + kitchen_outlets (Ch8),Unknown Noise/Standby,Mislabeled
+2011-04-30 15:17:38,1304176658,556.76,lighting (Ch9) + washer_dryer (Ch10),kitchen_outlets (Ch15),Mislabeled
+2011-04-30 15:19:15,1304176755,698.62,dishwaser (Ch6) + lighting (Ch18),kitchen_outlets (Ch15),Mislabeled
+2011-04-30 15:19:26,1304176766,904.71,refrigerator (Ch5) + dishwaser (Ch6),kitchen_outlets (Ch15),Mislabeled
+2011-04-30 15:22:07,1304176927,568.82,lighting (Ch9) + washer_dryer (Ch10),refrigerator (Ch5) + microwave (Ch11),Mislabeled
+2011-04-30 15:22:10,1304176930,464.43,washer_dryer (Ch19) + washer_dryer (Ch10),refrigerator (Ch5) + microwave (Ch11),Mislabeled
+2011-04-30 15:23:08,1304176988,1178.55,microwave (Ch11),Unknown Noise/Standby,Mislabeled
+2011-04-30 15:25:40,1304177140,677.13,dishwaser (Ch6) + kitchen_outlets (Ch8),washer_dryer (Ch10),Mislabeled
+2011-04-30 15:35:32,1304177732,644.88,dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-30 15:35:40,1304177740,690.87,dishwaser (Ch6) + lighting (Ch18),washer_dryer (Ch10),Mislabeled
+2011-04-30 15:39:37,1304177977,346.3,refrigerator (Ch5) + lighting (Ch9),washer_dryer (Ch10),Mislabeled
+2011-04-30 15:44:06,1304178246,653.3,refrigerator (Ch5) + washer_dryer (Ch10),washer_dryer (Ch10),Mislabeled
+2011-04-30 15:45:58,1304178358,368.13,washer_dryer (Ch10),washer_dryer (Ch10),Correct
+2011-04-30 15:46:06,1304178366,644.93,dishwaser (Ch6),washer_dryer (Ch10),Mislabeled
+2011-04-30 15:51:03,1304178663,624.57,dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-30 16:34:33,1304181273,4008.86,oven (Ch3) + washer_dryer (Ch20),oven (Ch3) + oven (Ch4) + refrigerator (Ch5),Mislabeled
+2011-04-30 16:35:15,1304181315,5941.76,washer_dryer (Ch20) + kitchen_outlets (Ch16),oven (Ch4),Mislabeled
+2011-04-30 16:37:35,1304181455,3667.62,washer_dryer (Ch20) + stove (Ch14),oven (Ch4) + washer_dryer (Ch20),Mislabeled
+2011-04-30 16:37:43,1304181463,3469.15,dishwaser (Ch6) + washer_dryer (Ch20),oven (Ch4) + washer_dryer (Ch20),Mislabeled
+2011-04-30 16:39:53,1304181593,3094.12,bathroom_gfi (Ch12) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-30 16:42:33,1304181753,584.87,dishwaser (Ch6),oven (Ch3) + washer_dryer (Ch10),Mislabeled
+2011-04-30 16:42:47,1304181767,3814.23,washer_dryer (Ch20) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-30 16:42:54,1304181774,1883.23,oven (Ch4) + washer_dryer (Ch10),oven (Ch3) + oven (Ch4) + washer_dryer (Ch10),Mislabeled
+2011-04-30 16:43:22,1304181802,3841.25,washer_dryer (Ch20) + microwave (Ch11),oven (Ch4) + washer_dryer (Ch20) + washer_dryer (Ch10),Mislabeled
+2011-04-30 16:44:02,1304181842,2939.32,oven (Ch4) + kitchen_outlets (Ch16),oven (Ch3) + oven (Ch4) + washer_dryer (Ch10),Mislabeled
+2011-04-30 16:47:04,1304182024,3501.82,dishwaser (Ch6) + washer_dryer (Ch20),washer_dryer (Ch10),Mislabeled
+2011-04-30 16:47:40,1304182060,4546.28,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20) + washer_dryer (Ch10),Mislabeled
+2011-04-30 16:49:08,1304182148,3787.09,washer_dryer (Ch20) + kitchen_outlets (Ch15),oven (Ch3) + oven (Ch4) + washer_dryer (Ch10),Mislabeled
+2011-04-30 16:49:52,1304182192,1317.17,refrigerator (Ch5) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-04-30 16:50:14,1304182214,2858.39,oven (Ch3) + bathroom_gfi (Ch12),oven (Ch3) + oven (Ch4) + washer_dryer (Ch10),Mislabeled
+2011-04-30 16:50:35,1304182235,3101.04,bathroom_gfi (Ch12) + kitchen_outlets (Ch16),washer_dryer (Ch10),Mislabeled
+2011-04-30 16:51:10,1304182270,3267.99,dishwaser (Ch6) + washer_dryer (Ch20),washer_dryer (Ch20) + washer_dryer (Ch10),Mislabeled
+2011-04-30 16:52:49,1304182369,3618.55,washer_dryer (Ch20) + stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-30 16:53:06,1304182386,953.28,stove (Ch14),washer_dryer (Ch10) + microwave (Ch11),Mislabeled
+2011-04-30 16:54:16,1304182456,4869.12,washer_dryer (Ch20) + kitchen_outlets (Ch16),oven (Ch3) + oven (Ch4) + washer_dryer (Ch10),Mislabeled
+2011-04-30 16:54:53,1304182493,3453.23,dishwaser (Ch6) + washer_dryer (Ch20),washer_dryer (Ch20),Mislabeled
+2011-04-30 16:56:03,1304182563,684.28,dishwaser (Ch6) + lighting (Ch18),microwave (Ch11),Mislabeled
+2011-04-30 16:56:44,1304182604,1005.22,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-30 16:57:06,1304182626,1160.69,microwave (Ch11),oven (Ch3) + oven (Ch4) + washer_dryer (Ch20) + washer_dryer (Ch10),Mislabeled
+2011-04-30 16:57:40,1304182660,3106.01,washer_dryer (Ch20) + washer_dryer (Ch10),oven (Ch4) + washer_dryer (Ch20),Mislabeled
+2011-04-30 16:59:07,1304182747,3374.01,dishwaser (Ch6) + washer_dryer (Ch20),Unknown Noise/Standby,Mislabeled
+2011-04-30 17:00:14,1304182814,4982.22,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-30 17:00:52,1304182852,4730.62,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-30 17:01:16,1304182876,1305.35,refrigerator (Ch5) + kitchen_outlets (Ch15),kitchen_outlets (Ch8) + microwave (Ch11),Mislabeled
+2011-04-30 17:02:21,1304182941,2171.2,dishwaser (Ch6) + kitchen_outlets (Ch16),washer_dryer (Ch10),Mislabeled
+2011-04-30 17:03:15,1304182995,4039.75,oven (Ch3) + washer_dryer (Ch20),oven (Ch4) + washer_dryer (Ch20) + washer_dryer (Ch10),Mislabeled
+2011-04-30 17:03:49,1304183029,2003.58,oven (Ch3) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-30 17:03:54,1304183034,3642.5,washer_dryer (Ch20) + stove (Ch14),washer_dryer (Ch20),Mislabeled
+2011-04-30 17:05:40,1304183140,2486.98,oven (Ch4) + kitchen_outlets (Ch15),oven (Ch3) + oven (Ch4) + washer_dryer (Ch10),Mislabeled
+2011-04-30 17:06:00,1304183160,2738.8,kitchen_outlets (Ch8) + washer_dryer (Ch20),oven (Ch4) + washer_dryer (Ch20) + washer_dryer (Ch10),Mislabeled
+2011-04-30 17:06:38,1304183198,3606.11,washer_dryer (Ch20) + stove (Ch14),oven (Ch4) + washer_dryer (Ch20) + washer_dryer (Ch10),Mislabeled
+2011-04-30 17:07:18,1304183238,2867.94,oven (Ch3) + bathroom_gfi (Ch12),washer_dryer (Ch10),Mislabeled
+2011-04-30 17:08:49,1304183329,2680.02,microwave (Ch11) + bathroom_gfi (Ch12),Unknown Noise/Standby,Mislabeled
+2011-04-30 17:09:26,1304183366,4410.92,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-30 17:11:24,1304183484,2791.34,lighting (Ch9) + washer_dryer (Ch20),Unknown Noise/Standby,Mislabeled
+2011-04-30 17:14:17,1304183657,4536.92,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-30 17:17:02,1304183822,3388.53,dishwaser (Ch6) + washer_dryer (Ch20),Unknown Noise/Standby,Mislabeled
+2011-04-30 17:21:08,1304184068,3238.43,washer_dryer (Ch20) + washer_dryer (Ch10),washer_dryer (Ch20),Mislabeled
+2011-04-30 17:23:12,1304184192,2727.13,washer_dryer (Ch19) + washer_dryer (Ch20),Unknown Noise/Standby,Mislabeled
+2011-04-30 17:27:48,1304184468,2867.01,oven (Ch3) + bathroom_gfi (Ch12),Unknown Noise/Standby,Mislabeled
+2011-04-30 17:29:44,1304184584,5082.16,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-30 17:47:24,1304185644,514.23,lighting (Ch17) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-30 17:49:43,1304185783,5745.37,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-30 17:49:47,1304185787,86.21,kitchen_outlets (Ch7) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-04-30 17:49:51,1304185791,58.35,lighting (Ch18),Unknown Noise/Standby,Mislabeled
+2011-04-30 17:55:16,1304186116,5099.84,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-30 17:55:52,1304186152,4071.42,oven (Ch3) + washer_dryer (Ch20),Unknown Noise/Standby,Mislabeled
+2011-04-30 17:57:22,1304186242,547.26,lighting (Ch9) + washer_dryer (Ch10),oven (Ch3) + washer_dryer (Ch10),Mislabeled
+2011-04-30 17:58:30,1304186310,2715.84,washer_dryer (Ch20),washer_dryer (Ch10),Mislabeled
+2011-04-30 17:59:03,1304186343,4297.93,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20) + washer_dryer (Ch10),Mislabeled
+2011-04-30 18:01:48,1304186508,4729.41,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-30 18:02:25,1304186545,3998.77,oven (Ch3) + washer_dryer (Ch20),washer_dryer (Ch20) + washer_dryer (Ch10),Mislabeled
+2011-04-30 18:05:09,1304186709,2784.45,lighting (Ch9) + washer_dryer (Ch20),washer_dryer (Ch10),Mislabeled
+2011-04-30 18:08:01,1304186881,4901.21,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch10),Mislabeled
+2011-04-30 18:08:36,1304186916,4413.35,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20) + washer_dryer (Ch10),Mislabeled
+2011-04-30 18:11:15,1304187075,2986.08,oven (Ch4) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-30 18:11:53,1304187113,4736.76,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-30 18:14:20,1304187260,3594.17,washer_dryer (Ch20) + stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-30 18:14:57,1304187297,3143.45,washer_dryer (Ch20) + washer_dryer (Ch10),washer_dryer (Ch20),Mislabeled
+2011-04-30 18:17:07,1304187427,3840.05,washer_dryer (Ch20) + microwave (Ch11),Unknown Noise/Standby,Mislabeled
+2011-04-30 18:17:41,1304187461,4879.33,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20) + washer_dryer (Ch10),Mislabeled
+2011-04-30 18:20:09,1304187609,4439.75,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch10),Mislabeled
+2011-04-30 18:22:10,1304187730,281.77,refrigerator (Ch5) + lighting (Ch9),washer_dryer (Ch10),Mislabeled
+2011-04-30 18:22:51,1304187771,4597.41,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-30 18:23:25,1304187805,3907.32,washer_dryer (Ch20) + microwave (Ch11),Unknown Noise/Standby,Mislabeled
+2011-04-30 18:26:24,1304187984,4866.62,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-30 18:28:27,1304188107,5041.9,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-30 18:29:02,1304188142,5136.28,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-30 18:29:19,1304188159,5591.95,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-30 18:29:26,1304188166,5754.45,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-30 18:31:03,1304188263,4210.01,washer_dryer (Ch20) + bathroom_gfi (Ch12),Unknown Noise/Standby,Mislabeled
+2011-04-30 18:31:41,1304188301,3503.86,dishwaser (Ch6) + washer_dryer (Ch20),washer_dryer (Ch20),Mislabeled
+2011-04-30 18:33:26,1304188406,3952.57,washer_dryer (Ch20) + microwave (Ch11),Unknown Noise/Standby,Mislabeled
+2011-04-30 18:34:05,1304188445,3872.29,washer_dryer (Ch20) + microwave (Ch11),washer_dryer (Ch20),Mislabeled
+2011-04-30 18:35:42,1304188542,3824.7,washer_dryer (Ch20) + kitchen_outlets (Ch15),washer_dryer (Ch20),Mislabeled
+2011-04-30 18:36:20,1304188580,4808.53,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-30 18:37:48,1304188668,4392.59,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-30 18:38:23,1304188703,4105.62,oven (Ch4) + washer_dryer (Ch20),Unknown Noise/Standby,Mislabeled
+2011-04-30 18:40:05,1304188805,3939.84,washer_dryer (Ch20) + microwave (Ch11),lighting (Ch18),Mislabeled
+2011-04-30 18:40:43,1304188843,5475.3,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-30 18:40:47,1304188847,75.31,kitchen_outlets (Ch7) + lighting (Ch18),Unknown Noise/Standby,Mislabeled
+2011-04-30 18:40:50,1304188850,41.94,washer_dryer (Ch19) + electric_heat (Ch13),Unknown Noise/Standby,Mislabeled
+2011-04-30 18:40:52,1304188852,37.13,kitchen_outlets (Ch7) + washer_dryer (Ch19),Unknown Noise/Standby,Mislabeled
+2011-04-30 18:42:19,1304188939,4707.78,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-30 18:42:57,1304188977,4740.16,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-30 18:44:23,1304189063,4180.79,washer_dryer (Ch20) + bathroom_gfi (Ch12),Unknown Noise/Standby,Mislabeled
+2011-04-30 18:44:57,1304189097,3249.7,washer_dryer (Ch20) + washer_dryer (Ch10),washer_dryer (Ch20),Mislabeled
+2011-04-30 18:46:34,1304189194,2783.49,lighting (Ch9) + washer_dryer (Ch20),Unknown Noise/Standby,Mislabeled
+2011-04-30 18:47:13,1304189233,3599.56,washer_dryer (Ch20) + stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-30 18:48:47,1304189327,3648.92,washer_dryer (Ch20) + stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-04-30 18:49:25,1304189365,4686.94,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-30 18:50:11,1304189411,4030.21,oven (Ch3) + washer_dryer (Ch20),Unknown Noise/Standby,Mislabeled
+2011-04-30 18:53:13,1304189593,5488.85,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-30 18:55:58,1304189758,3997.61,oven (Ch3) + washer_dryer (Ch20),Unknown Noise/Standby,Mislabeled
+2011-04-30 18:56:36,1304189796,5354.89,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-30 18:57:27,1304189847,3513.3,dishwaser (Ch6) + washer_dryer (Ch20),Unknown Noise/Standby,Mislabeled
+2011-04-30 19:00:58,1304190058,3924.44,washer_dryer (Ch20) + microwave (Ch11),washer_dryer (Ch20),Mislabeled
+2011-04-30 19:03:40,1304190220,5043.02,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-30 19:04:17,1304190257,4484.37,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-30 19:04:44,1304190284,2939.93,oven (Ch4) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-30 19:26:16,1304191576,536.81,lighting (Ch9) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-30 19:32:30,1304191950,3312.75,dishwaser (Ch6) + washer_dryer (Ch20),washer_dryer (Ch20),Mislabeled
+2011-04-30 19:34:53,1304192093,5580.75,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-30 19:36:04,1304192164,3182.45,washer_dryer (Ch20) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-30 19:38:39,1304192319,5161.78,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-30 19:38:48,1304192328,42.21,washer_dryer (Ch19) + electric_heat (Ch13),Unknown Noise/Standby,Mislabeled
+2011-04-30 19:39:21,1304192361,106.87,kitchen_outlets (Ch8) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-30 19:39:49,1304192389,4533.61,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-30 19:42:35,1304192555,4821.21,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-30 19:43:41,1304192621,4703.09,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-30 19:46:28,1304192788,3031.34,bathroom_gfi (Ch12) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-30 19:47:34,1304192854,4357.77,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-30 19:50:25,1304193025,5158.58,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-04-30 19:51:34,1304193094,3312.1,dishwaser (Ch6) + washer_dryer (Ch20),Unknown Noise/Standby,Mislabeled
+2011-04-30 19:54:37,1304193277,2933.51,oven (Ch4) + bathroom_gfi (Ch12),washer_dryer (Ch20),Mislabeled
+2011-04-30 19:55:43,1304193343,4748.28,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-04-30 20:05:53,1304193953,357.19,refrigerator (Ch5) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-30 20:45:44,1304196344,536.4,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-30 20:45:47,1304196347,684.86,dishwaser (Ch6) + lighting (Ch18),Unknown Noise/Standby,Mislabeled
+2011-04-30 20:46:44,1304196404,1368.23,refrigerator (Ch5) + microwave (Ch11),Unknown Noise/Standby,Mislabeled
+2011-04-30 20:49:59,1304196599,568.76,lighting (Ch9) + washer_dryer (Ch10),washer_dryer (Ch10),Mislabeled
+2011-04-30 21:00:51,1304197251,525.46,lighting (Ch9) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-30 21:00:59,1304197259,740.28,dishwaser (Ch6) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-04-30 21:04:55,1304197495,640.88,dishwaser (Ch6),washer_dryer (Ch10),Mislabeled
+2011-04-30 21:09:24,1304197764,700.15,dishwaser (Ch6) + lighting (Ch17),washer_dryer (Ch10),Mislabeled
+2011-04-30 21:11:17,1304197877,619.83,dishwaser (Ch6),washer_dryer (Ch10),Mislabeled
+2011-04-30 21:11:24,1304197884,721.45,dishwaser (Ch6) + lighting (Ch9),washer_dryer (Ch10),Mislabeled
+2011-04-30 21:16:21,1304198181,539.85,lighting (Ch9) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-30 21:23:04,1304198584,657.23,dishwaser (Ch6) + washer_dryer (Ch19),microwave (Ch11),Mislabeled
+2011-04-30 21:23:06,1304198586,442.04,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-30 21:24:20,1304198660,1241.11,lighting (Ch17) + microwave (Ch11),microwave (Ch11),Mislabeled
+2011-04-30 23:14:07,1304205247,498.11,lighting (Ch18) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-30 23:14:10,1304205250,566.41,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-30 23:16:07,1304205367,1021.26,stove (Ch14),microwave (Ch11),Mislabeled
+2011-04-30 23:20:08,1304205608,526.3,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-30 23:20:20,1304205620,807.23,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-04-30 23:20:39,1304205639,458.86,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-30 23:20:42,1304205642,523.96,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-30 23:20:52,1304205652,1237.35,lighting (Ch17) + microwave (Ch11),Unknown Noise/Standby,Mislabeled
+2011-04-30 23:21:27,1304205687,519.82,lighting (Ch17) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-30 23:21:30,1304205690,552.37,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-30 23:21:38,1304205698,1359.14,oven (Ch3),Unknown Noise/Standby,Mislabeled
+2011-04-30 23:50:52,1304207452,529.41,lighting (Ch9) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-04-30 23:50:54,1304207454,449.02,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-04-30 23:53:52,1304207632,1311.54,refrigerator (Ch5) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-05-01 02:37:35,1304217455,185.43,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-05-01 02:37:40,1304217460,178.47,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-05-01 02:53:22,1304218402,815.32,refrigerator (Ch5) + dishwaser (Ch6),dishwaser (Ch6),Mislabeled
+2011-05-01 02:55:20,1304218520,823.32,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-05-01 02:55:35,1304218535,290.29,refrigerator (Ch5) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-05-01 02:55:37,1304218537,779.81,refrigerator (Ch5) + dishwaser (Ch6),dishwaser (Ch6),Mislabeled
+2011-05-01 02:58:35,1304218715,633.55,dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-05-01 02:58:49,1304218729,200.71,refrigerator (Ch5),Unknown Noise/Standby,Mislabeled
+2011-05-01 02:58:51,1304218731,653.46,refrigerator (Ch5) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-01 03:01:50,1304218910,1059.18,kitchen_outlets (Ch8) + stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-01 03:02:06,1304218926,855.24,refrigerator (Ch5) + dishwaser (Ch6),dishwaser (Ch6),Mislabeled
+2011-05-01 03:24:44,1304220284,605.98,dishwaser (Ch6),dishwaser (Ch6),Correct
+2011-05-01 03:32:59,1304220779,101.37,kitchen_outlets (Ch8) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-05-01 03:33:14,1304220794,185.7,refrigerator (Ch5),Unknown Noise/Standby,Mislabeled
+2011-05-01 03:33:59,1304220839,170.93,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-05-01 03:34:13,1304220853,191.94,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-05-01 03:34:59,1304220899,146.82,lighting (Ch9) + lighting (Ch17),dishwaser (Ch6),Mislabeled
+2011-05-01 03:35:13,1304220913,194.89,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-05-01 03:35:58,1304220958,96.75,lighting (Ch9) + electric_heat (Ch13),dishwaser (Ch6),Mislabeled
+2011-05-01 03:36:14,1304220974,194.14,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-05-01 03:36:59,1304221019,193.87,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-05-01 03:37:13,1304221033,188.68,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-05-01 03:46:20,1304221580,632.31,dishwaser (Ch6),dishwaser (Ch6),Correct
+2011-05-01 04:05:27,1304222727,607.41,dishwaser (Ch6),dishwaser (Ch6),Correct
+2011-05-01 04:22:57,1304223777,975.21,stove (Ch14),dishwaser (Ch6),Mislabeled
+2011-05-01 04:28:56,1304224136,389.97,washer_dryer (Ch10),dishwaser (Ch6),Mislabeled
+2011-05-01 04:29:58,1304224198,407.98,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-01 04:35:56,1304224556,254.9,refrigerator (Ch5) + lighting (Ch18),dishwaser (Ch6),Mislabeled
+2011-05-01 10:28:06,1304245686,695.65,dishwaser (Ch6) + lighting (Ch18),Unknown Noise/Standby,Mislabeled
+2011-05-01 10:30:48,1304245848,980.58,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-01 10:33:12,1304245992,564.31,lighting (Ch9) + washer_dryer (Ch10),kitchen_outlets (Ch15),Mislabeled
+2011-05-01 10:34:41,1304246081,623.82,dishwaser (Ch6),kitchen_outlets (Ch15),Mislabeled
+2011-05-01 10:34:54,1304246094,728.13,dishwaser (Ch6) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-05-01 10:38:54,1304246334,579.91,lighting (Ch9) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-01 10:38:57,1304246337,695.59,dishwaser (Ch6) + lighting (Ch18),microwave (Ch11),Mislabeled
+2011-05-01 10:40:55,1304246455,1173.73,microwave (Ch11),Unknown Noise/Standby,Mislabeled
+2011-05-01 10:43:25,1304246605,539.85,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-05-01 10:43:28,1304246608,602.55,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-01 10:43:53,1304246633,985.07,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-01 10:44:25,1304246665,1270.53,refrigerator (Ch5) + kitchen_outlets (Ch15),microwave (Ch11),Mislabeled
+2011-05-01 10:46:09,1304246769,548.32,lighting (Ch9) + washer_dryer (Ch10),bathroom_gfi (Ch12),Mislabeled
+2011-05-01 10:46:11,1304246771,810.42,refrigerator (Ch5) + dishwaser (Ch6),bathroom_gfi (Ch12),Mislabeled
+2011-05-01 11:00:40,1304247640,1629.88,washer_dryer (Ch10) + microwave (Ch11),bathroom_gfi (Ch12),Mislabeled
+2011-05-01 11:03:41,1304247821,1293.38,refrigerator (Ch5) + kitchen_outlets (Ch15),bathroom_gfi (Ch12),Mislabeled
+2011-05-01 13:29:55,1304256595,674.5,dishwaser (Ch6) + kitchen_outlets (Ch8),Unknown Noise/Standby,Mislabeled
+2011-05-01 13:30:55,1304256655,1591.82,lighting (Ch17) + kitchen_outlets (Ch16),microwave (Ch11),Mislabeled
+2011-05-01 13:34:23,1304256863,665.67,dishwaser (Ch6) + electric_heat (Ch13),microwave (Ch11),Mislabeled
+2011-05-01 13:34:25,1304256865,521.05,lighting (Ch17) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-05-01 13:35:23,1304256923,1354.91,oven (Ch3),lighting (Ch18) + microwave (Ch11),Mislabeled
+2011-05-01 14:58:35,1304261915,670.29,dishwaser (Ch6) + kitchen_outlets (Ch8),microwave (Ch11),Mislabeled
+2011-05-01 14:58:38,1304261918,388.25,washer_dryer (Ch10),refrigerator (Ch5) + microwave (Ch11),Mislabeled
+2011-05-01 15:29:08,1304263748,250.13,refrigerator (Ch5) + lighting (Ch18),Unknown Noise/Standby,Mislabeled
+2011-05-01 16:34:10,1304267650,715.01,dishwaser (Ch6) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-05-01 16:34:12,1304267652,325.72,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-05-01 16:35:11,1304267711,1582.85,lighting (Ch17) + bathroom_gfi (Ch12),microwave (Ch11),Mislabeled
+2011-05-01 17:33:16,1304271196,651.7,refrigerator (Ch5) + washer_dryer (Ch10),kitchen_outlets (Ch15),Mislabeled
+2011-05-01 17:37:45,1304271465,847.15,refrigerator (Ch5) + dishwaser (Ch6),kitchen_outlets (Ch15),Mislabeled
+2011-05-01 17:37:57,1304271477,724.0,dishwaser (Ch6) + lighting (Ch9),microwave (Ch11) + bathroom_gfi (Ch12) + electric_heat (Ch13),Mislabeled
+2011-05-01 17:38:00,1304271480,382.54,washer_dryer (Ch10),refrigerator (Ch5) + microwave (Ch11) + bathroom_gfi (Ch12),Mislabeled
+2011-05-01 17:38:57,1304271537,1596.76,lighting (Ch9) + kitchen_outlets (Ch16),microwave (Ch11),Mislabeled
+2011-05-01 20:45:40,1304282740,3454.76,dishwaser (Ch6) + washer_dryer (Ch20),washer_dryer (Ch20),Mislabeled
+2011-05-01 20:50:58,1304283058,619.56,dishwaser (Ch6),washer_dryer (Ch10),Mislabeled
+2011-05-01 20:52:12,1304283132,4962.36,washer_dryer (Ch20) + kitchen_outlets (Ch16),refrigerator (Ch5),Mislabeled
+2011-05-01 20:53:24,1304283204,5349.0,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-05-01 20:55:56,1304283356,1665.09,dishwaser (Ch6) + stove (Ch14),washer_dryer (Ch10),Mislabeled
+2011-05-01 20:57:09,1304283429,5044.31,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-05-01 20:58:00,1304283480,683.2,dishwaser (Ch6) + lighting (Ch18),Unknown Noise/Standby,Mislabeled
+2011-05-01 20:59:34,1304283574,4097.49,oven (Ch3) + washer_dryer (Ch20),washer_dryer (Ch10),Mislabeled
+2011-05-01 21:01:23,1304283683,3465.99,dishwaser (Ch6) + washer_dryer (Ch20),washer_dryer (Ch20) + washer_dryer (Ch10),Mislabeled
+2011-05-01 21:01:55,1304283715,431.41,washer_dryer (Ch10),washer_dryer (Ch10),Correct
+2011-05-01 21:02:42,1304283762,3870.56,washer_dryer (Ch20) + microwave (Ch11),Unknown Noise/Standby,Mislabeled
+2011-05-01 21:05:09,1304283909,761.45,dishwaser (Ch6) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-05-01 21:06:02,1304283962,680.11,dishwaser (Ch6) + kitchen_outlets (Ch8),Unknown Noise/Standby,Mislabeled
+2011-05-01 21:06:09,1304283969,771.68,dishwaser (Ch6) + lighting (Ch9),washer_dryer (Ch10),Mislabeled
+2011-05-01 21:06:59,1304284019,4230.13,washer_dryer (Ch20) + bathroom_gfi (Ch12),washer_dryer (Ch20) + washer_dryer (Ch10),Mislabeled
+2011-05-01 21:07:07,1304284027,3584.47,washer_dryer (Ch20) + stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-01 21:10:06,1304284206,686.95,dishwaser (Ch6) + lighting (Ch18),Unknown Noise/Standby,Mislabeled
+2011-05-01 21:44:51,1304286291,501.87,lighting (Ch18) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-01 21:45:08,1304286308,809.69,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-05-01 21:49:34,1304286574,4441.47,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-05-01 21:49:38,1304286578,77.38,lighting (Ch18) + electric_heat (Ch13),washer_dryer (Ch20),Mislabeled
+2011-05-01 21:49:43,1304286583,87.09,kitchen_outlets (Ch7) + lighting (Ch17),washer_dryer (Ch20),Mislabeled
+2011-05-01 21:49:46,1304286586,57.22,lighting (Ch18),washer_dryer (Ch20),Mislabeled
+2011-05-01 21:54:10,1304286850,3694.92,washer_dryer (Ch20) + stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-01 21:54:50,1304286890,4953.19,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20) + washer_dryer (Ch10),Mislabeled
+2011-05-01 21:57:01,1304287021,980.65,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-01 21:57:19,1304287039,2900.75,refrigerator (Ch5) + washer_dryer (Ch20),washer_dryer (Ch10),Mislabeled
+2011-05-01 21:59:27,1304287167,3901.97,washer_dryer (Ch20) + microwave (Ch11),washer_dryer (Ch20) + washer_dryer (Ch10),Mislabeled
+2011-05-01 22:00:16,1304287216,1215.85,refrigerator (Ch5) + stove (Ch14),washer_dryer (Ch10) + microwave (Ch11),Mislabeled
+2011-05-01 22:02:00,1304287320,3858.95,washer_dryer (Ch20) + microwave (Ch11),washer_dryer (Ch10),Mislabeled
+2011-05-01 22:04:24,1304287464,5013.19,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20) + washer_dryer (Ch10),Mislabeled
+2011-05-01 22:06:20,1304287580,2924.59,oven (Ch4) + bathroom_gfi (Ch12),washer_dryer (Ch10),Mislabeled
+2011-05-01 22:09:15,1304287755,4201.18,washer_dryer (Ch20) + bathroom_gfi (Ch12),washer_dryer (Ch20),Mislabeled
+2011-05-01 22:09:41,1304287781,413.4,washer_dryer (Ch10),washer_dryer (Ch10),Correct
+2011-05-01 22:10:53,1304287853,3240.93,washer_dryer (Ch20) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-01 22:13:01,1304287981,721.2,dishwaser (Ch6) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-05-01 22:14:27,1304288067,5469.2,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-05-01 22:14:49,1304288089,171.67,refrigerator (Ch5),refrigerator (Ch5) + washer_dryer (Ch10),Mislabeled
+2011-05-01 22:14:53,1304288093,339.04,refrigerator (Ch5) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-05-01 22:15:00,1304288100,608.35,dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-05-01 22:15:38,1304288138,4280.74,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20) + washer_dryer (Ch10),Mislabeled
+2011-05-01 22:19:57,1304288397,446.57,washer_dryer (Ch10),washer_dryer (Ch10),Correct
+2011-05-01 22:25:48,1304288748,1307.02,refrigerator (Ch5) + kitchen_outlets (Ch15),bathroom_gfi (Ch12),Mislabeled
+2011-05-01 22:28:18,1304288898,1527.86,kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-05-01 22:29:12,1304288952,467.64,washer_dryer (Ch19) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-01 22:29:56,1304288996,2790.94,lighting (Ch9) + washer_dryer (Ch20),washer_dryer (Ch20),Mislabeled
+2011-05-01 22:29:58,1304288998,1890.13,oven (Ch4) + washer_dryer (Ch10),washer_dryer (Ch20),Mislabeled
+2011-05-01 22:36:24,1304289384,3911.42,washer_dryer (Ch20) + microwave (Ch11),washer_dryer (Ch20),Mislabeled
+2011-05-01 22:36:57,1304289417,3870.03,washer_dryer (Ch20) + microwave (Ch11),washer_dryer (Ch20),Mislabeled
+2011-05-01 22:40:33,1304289633,2613.82,kitchen_outlets (Ch15) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-05-01 22:41:09,1304289669,4545.67,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-05-01 22:43:29,1304289809,5768.67,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-05-02 02:37:18,1304303838,577.91,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-05-02 02:37:21,1304303841,654.67,refrigerator (Ch5) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-02 02:40:18,1304304018,1001.95,stove (Ch14),microwave (Ch11),Mislabeled
+2011-05-02 11:16:27,1304334987,660.53,dishwaser (Ch6) + kitchen_outlets (Ch7),kitchen_outlets (Ch15),Mislabeled
+2011-05-02 11:21:34,1304335294,718.6,dishwaser (Ch6) + lighting (Ch9),kitchen_outlets (Ch15),Mislabeled
+2011-05-02 11:23:00,1304335380,786.46,refrigerator (Ch5) + dishwaser (Ch6),kitchen_outlets (Ch15),Mislabeled
+2011-05-02 11:23:13,1304335393,557.74,lighting (Ch9) + washer_dryer (Ch10),kitchen_outlets (Ch15),Mislabeled
+2011-05-02 11:24:10,1304335450,564.48,lighting (Ch9) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-02 11:24:12,1304335452,603.33,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-02 11:25:09,1304335509,857.08,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-05-02 11:28:05,1304335685,1000.39,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-02 11:32:51,1304335971,1263.39,refrigerator (Ch5) + kitchen_outlets (Ch15),bathroom_gfi (Ch12),Mislabeled
+2011-05-03 00:28:19,1304382499,853.08,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-03 00:28:21,1304382501,489.26,kitchen_outlets (Ch8) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-03 00:31:05,1304382665,767.24,dishwaser (Ch6) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-05-03 08:28:34,1304411314,325.25,refrigerator (Ch5) + lighting (Ch9),refrigerator (Ch5),Mislabeled
+2011-05-03 09:27:16,1304414836,791.99,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-05-03 09:31:57,1304415117,640.26,dishwaser (Ch6),kitchen_outlets (Ch15),Mislabeled
+2011-05-03 09:33:48,1304415228,1096.5,electric_heat (Ch13) + kitchen_outlets (Ch15),kitchen_outlets (Ch15),Mislabeled
+2011-05-03 09:34:00,1304415240,790.83,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-05-03 09:38:10,1304415490,661.59,dishwaser (Ch6) + kitchen_outlets (Ch7),microwave (Ch11),Mislabeled
+2011-05-03 09:38:13,1304415493,296.75,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-05-03 09:39:10,1304415550,1265.37,refrigerator (Ch5) + kitchen_outlets (Ch15),microwave (Ch11),Mislabeled
+2011-05-03 09:42:44,1304415764,635.64,dishwaser (Ch6),refrigerator (Ch5) + microwave (Ch11),Mislabeled
+2011-05-03 09:43:43,1304415823,1264.26,refrigerator (Ch5) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-05-03 11:24:41,1304421881,834.31,refrigerator (Ch5) + dishwaser (Ch6),dishwaser (Ch6) + bathroom_gfi (Ch12),Mislabeled
+2011-05-03 11:28:06,1304422086,1617.31,oven (Ch4) + refrigerator (Ch5),Unknown Noise/Standby,Mislabeled
+2011-05-03 11:32:30,1304422350,168.0,lighting (Ch9) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-05-03 11:33:00,1304422380,281.89,refrigerator (Ch5) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-05-03 11:39:26,1304422766,455.65,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-03 11:39:41,1304422781,357.46,refrigerator (Ch5) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-05-03 11:42:40,1304422960,774.05,dishwaser (Ch6) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-05-03 11:42:55,1304422975,219.77,refrigerator (Ch5) + kitchen_outlets (Ch7),dishwaser (Ch6),Mislabeled
+2011-05-03 11:42:57,1304422977,547.51,lighting (Ch9) + washer_dryer (Ch10),dishwaser (Ch6),Mislabeled
+2011-05-03 11:45:56,1304423156,631.14,dishwaser (Ch6),dishwaser (Ch6),Correct
+2011-05-03 11:46:10,1304423170,328.74,refrigerator (Ch5) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-05-03 11:46:12,1304423172,528.21,lighting (Ch9) + washer_dryer (Ch10),dishwaser (Ch6),Mislabeled
+2011-05-03 12:13:11,1304424791,646.36,refrigerator (Ch5) + washer_dryer (Ch10),dishwaser (Ch6),Mislabeled
+2011-05-03 12:15:11,1304424911,140.72,lighting (Ch9) + lighting (Ch17),dishwaser (Ch6),Mislabeled
+2011-05-03 12:15:25,1304424925,222.34,refrigerator (Ch5) + electric_heat (Ch13),Unknown Noise/Standby,Mislabeled
+2011-05-03 12:21:25,1304425285,114.87,lighting (Ch17) + lighting (Ch18),Unknown Noise/Standby,Mislabeled
+2011-05-03 12:21:40,1304425300,221.79,refrigerator (Ch5) + kitchen_outlets (Ch7),dishwaser (Ch6),Mislabeled
+2011-05-03 12:22:25,1304425345,218.0,refrigerator (Ch5) + washer_dryer (Ch19),Unknown Noise/Standby,Mislabeled
+2011-05-03 12:22:40,1304425360,219.34,refrigerator (Ch5) + kitchen_outlets (Ch7),dishwaser (Ch6),Mislabeled
+2011-05-03 12:23:26,1304425406,162.12,lighting (Ch9) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-05-03 12:23:40,1304425420,224.31,refrigerator (Ch5) + electric_heat (Ch13),dishwaser (Ch6),Mislabeled
+2011-05-03 12:24:25,1304425465,131.53,lighting (Ch9) + lighting (Ch18),Unknown Noise/Standby,Mislabeled
+2011-05-03 12:24:40,1304425480,224.11,refrigerator (Ch5) + electric_heat (Ch13),dishwaser (Ch6),Mislabeled
+2011-05-03 12:25:25,1304425525,207.94,refrigerator (Ch5),Unknown Noise/Standby,Mislabeled
+2011-05-03 12:25:40,1304425540,223.5,refrigerator (Ch5) + electric_heat (Ch13),dishwaser (Ch6),Mislabeled
+2011-05-03 12:42:37,1304426557,579.84,lighting (Ch9) + washer_dryer (Ch10),dishwaser (Ch6),Mislabeled
+2011-05-03 12:52:40,1304427160,663.06,dishwaser (Ch6) + kitchen_outlets (Ch7),Unknown Noise/Standby,Mislabeled
+2011-05-03 13:10:10,1304428210,789.92,refrigerator (Ch5) + dishwaser (Ch6),dishwaser (Ch6),Mislabeled
+2011-05-03 13:23:10,1304428990,270.53,refrigerator (Ch5) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-05-03 13:24:40,1304429080,486.72,kitchen_outlets (Ch8) + washer_dryer (Ch10),dishwaser (Ch6),Mislabeled
+2011-05-06 20:49:01,1304714941,369.1,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-07 00:33:50,1304728430,705.9,dishwaser (Ch6) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-05-07 00:34:32,1304728472,949.13,stove (Ch14),microwave (Ch11),Mislabeled
+2011-05-07 00:34:39,1304728479,590.29,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-07 00:35:33,1304728533,841.73,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11) + stove (Ch14) + kitchen_outlets (Ch15),Mislabeled
+2011-05-07 00:35:38,1304728538,795.38,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-07 00:37:03,1304728623,1159.36,lighting (Ch9) + kitchen_outlets (Ch15),microwave (Ch11),Mislabeled
+2011-05-07 00:37:08,1304728628,605.52,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-07 00:37:10,1304728630,874.91,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-07 00:37:47,1304728667,1476.36,oven (Ch4) + lighting (Ch17),microwave (Ch11),Mislabeled
+2011-05-07 00:58:31,1304729911,567.14,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-05-07 00:58:34,1304729914,494.7,lighting (Ch18) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-05-07 01:01:32,1304730092,754.51,dishwaser (Ch6) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-05-07 13:12:56,1304773976,1178.8,microwave (Ch11),Unknown Noise/Standby,Mislabeled
+2011-05-07 14:45:36,1304779536,796.5,refrigerator (Ch5) + dishwaser (Ch6),washer_dryer (Ch10),Mislabeled
+2011-05-07 14:57:29,1304780249,436.41,washer_dryer (Ch10),washer_dryer (Ch10),Correct
+2011-05-07 14:57:36,1304780256,720.27,dishwaser (Ch6) + lighting (Ch9),washer_dryer (Ch10),Mislabeled
+2011-05-07 15:01:33,1304780493,519.87,lighting (Ch17) + washer_dryer (Ch10),washer_dryer (Ch10),Mislabeled
+2011-05-07 15:04:53,1304780693,710.46,dishwaser (Ch6) + lighting (Ch9),washer_dryer (Ch10),Mislabeled
+2011-05-07 15:06:46,1304780806,388.39,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-07 15:06:54,1304780814,713.56,dishwaser (Ch6) + lighting (Ch9),washer_dryer (Ch10),Mislabeled
+2011-05-07 15:11:50,1304781110,679.81,dishwaser (Ch6) + kitchen_outlets (Ch8),washer_dryer (Ch10),Mislabeled
+2011-05-07 15:38:41,1304782721,914.67,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-05-07 15:41:20,1304782880,6385.15,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-05-07 15:41:29,1304782889,56.81,lighting (Ch18),Unknown Noise/Standby,Mislabeled
+2011-05-07 15:43:42,1304783022,945.0,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-07 15:47:32,1304783252,3629.93,washer_dryer (Ch20) + stove (Ch14),refrigerator (Ch5) + washer_dryer (Ch20),Mislabeled
+2011-05-07 15:47:56,1304783276,1618.68,oven (Ch4) + refrigerator (Ch5),microwave (Ch11),Mislabeled
+2011-05-07 15:48:42,1304783322,4219.07,washer_dryer (Ch20) + bathroom_gfi (Ch12),Unknown Noise/Standby,Mislabeled
+2011-05-07 15:51:27,1304783487,4397.44,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-05-07 15:52:48,1304783568,4720.25,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-05-07 15:55:01,1304783701,5043.4,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-05-07 15:56:23,1304783783,4105.54,oven (Ch4) + washer_dryer (Ch20),washer_dryer (Ch20),Mislabeled
+2011-05-07 15:56:27,1304783787,89.31,lighting (Ch17) + electric_heat (Ch13),washer_dryer (Ch20),Mislabeled
+2011-05-07 15:56:29,1304783789,107.15,kitchen_outlets (Ch8) + lighting (Ch9),washer_dryer (Ch20),Mislabeled
+2011-05-07 15:58:18,1304783898,3086.37,bathroom_gfi (Ch12) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-05-11 07:19:43,1305098383,625.34,dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-05-11 10:31:02,1305109862,630.17,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-11 10:31:04,1305109864,430.21,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-05-11 10:31:15,1305109875,518.01,lighting (Ch17) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-11 10:32:02,1305109922,932.91,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-11 10:32:44,1305109964,606.16,dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-05-11 10:33:11,1305109991,897.33,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-05-11 10:34:09,1305110049,1383.89,oven (Ch3) + kitchen_outlets (Ch7),Unknown Noise/Standby,Mislabeled
+2011-05-11 10:35:36,1305110136,318.06,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-05-11 10:35:39,1305110139,891.97,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-11 10:36:09,1305110169,1017.93,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-11 10:36:36,1305110196,1086.45,lighting (Ch18) + stove (Ch14),microwave (Ch11),Mislabeled
+2011-05-11 10:36:40,1305110200,1149.62,lighting (Ch9) + kitchen_outlets (Ch15),kitchen_outlets (Ch16),Mislabeled
+2011-05-11 10:37:57,1305110277,822.03,refrigerator (Ch5) + dishwaser (Ch6),kitchen_outlets (Ch15),Mislabeled
+2011-05-11 10:38:09,1305110289,824.19,refrigerator (Ch5) + dishwaser (Ch6),kitchen_outlets (Ch15),Mislabeled
+2011-05-11 10:38:33,1305110313,871.65,refrigerator (Ch5) + dishwaser (Ch6),refrigerator (Ch5),Mislabeled
+2011-05-11 10:40:10,1305110410,1037.14,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-11 12:04:16,1305115456,925.86,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-05-11 12:09:10,1305115750,1168.42,microwave (Ch11),Unknown Noise/Standby,Mislabeled
+2011-05-11 14:26:36,1305123996,335.82,refrigerator (Ch5) + lighting (Ch9),refrigerator (Ch5),Mislabeled
+2011-05-12 00:12:34,1305159154,509.53,lighting (Ch18) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-12 00:12:37,1305159157,476.72,washer_dryer (Ch10) + electric_heat (Ch13),microwave (Ch11),Mislabeled
+2011-05-12 00:15:25,1305159325,969.81,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-12 00:15:33,1305159333,514.97,lighting (Ch17) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-05-12 00:15:36,1305159336,511.36,lighting (Ch18) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-12 00:16:18,1305159378,1442.94,oven (Ch4) + kitchen_outlets (Ch8),Unknown Noise/Standby,Mislabeled
+2011-05-12 10:49:04,1305197344,944.87,stove (Ch14),kitchen_outlets (Ch15),Mislabeled
+2011-05-12 10:52:54,1305197574,330.2,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-05-12 10:52:56,1305197576,718.58,dishwaser (Ch6) + lighting (Ch9),refrigerator (Ch5),Mislabeled
+2011-05-12 10:53:52,1305197632,1437.91,oven (Ch4) + electric_heat (Ch13),microwave (Ch11) + kitchen_outlets (Ch15),Mislabeled
+2011-05-12 10:54:07,1305197647,566.24,lighting (Ch9) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-12 10:54:28,1305197668,558.57,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-05-12 10:54:31,1305197671,609.94,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-12 10:55:36,1305197736,884.66,refrigerator (Ch5) + dishwaser (Ch6),kitchen_outlets (Ch15),Mislabeled
+2011-05-12 10:55:48,1305197748,982.76,stove (Ch14),kitchen_outlets (Ch15),Mislabeled
+2011-05-12 10:56:28,1305197788,1108.22,kitchen_outlets (Ch8) + kitchen_outlets (Ch15),microwave (Ch11),Mislabeled
+2011-05-12 10:57:57,1305197877,553.95,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-05-12 10:58:00,1305197880,556.01,lighting (Ch9) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-12 10:58:57,1305197937,1497.51,oven (Ch4) + lighting (Ch9),refrigerator (Ch5),Mislabeled
+2011-05-12 11:23:23,1305199403,1519.07,bathroom_gfi (Ch12),bathroom_gfi (Ch12),Correct
+2011-05-12 11:26:49,1305199609,1407.02,oven (Ch4),Unknown Noise/Standby,Mislabeled
+2011-05-12 11:50:53,1305201053,594.92,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-12 11:50:55,1305201055,438.8,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-05-12 11:52:13,1305201133,1168.42,microwave (Ch11),Unknown Noise/Standby,Mislabeled
+2011-05-13 02:38:25,1305254305,523.86,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-05-13 02:38:28,1305254308,570.1,lighting (Ch9) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-13 02:41:25,1305254485,1248.48,lighting (Ch9) + microwave (Ch11),microwave (Ch11),Mislabeled
+2011-05-13 08:55:01,1305276901,422.26,washer_dryer (Ch10),refrigerator (Ch5),Mislabeled
+2011-05-22 20:04:46,1306094686,500.93,lighting (Ch18) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-22 20:06:33,1306094793,1247.3,lighting (Ch9) + microwave (Ch11),kitchen_outlets (Ch16),Mislabeled
+2011-05-22 20:07:06,1306094826,1062.26,kitchen_outlets (Ch8) + stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-22 20:10:53,1306095053,4795.06,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-05-22 20:16:40,1306095400,2874.13,oven (Ch3) + bathroom_gfi (Ch12),Unknown Noise/Standby,Mislabeled
+2011-05-22 20:17:14,1306095434,3442.93,dishwaser (Ch6) + washer_dryer (Ch20),washer_dryer (Ch20),Mislabeled
+2011-05-22 20:20:12,1306095612,4480.88,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-05-22 20:20:48,1306095648,4402.42,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-05-22 20:20:52,1306095652,63.47,lighting (Ch17),washer_dryer (Ch20),Mislabeled
+2011-05-22 20:20:56,1306095656,70.49,lighting (Ch18) + washer_dryer (Ch19),washer_dryer (Ch20),Mislabeled
+2011-05-22 20:23:45,1306095825,3950.11,washer_dryer (Ch20) + microwave (Ch11),Unknown Noise/Standby,Mislabeled
+2011-05-22 20:24:21,1306095861,5547.42,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-05-22 20:24:58,1306095898,604.07,dishwaser (Ch6),washer_dryer (Ch10),Mislabeled
+2011-05-22 20:27:05,1306096025,4945.73,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch10),Mislabeled
+2011-05-22 20:27:42,1306096062,5433.91,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-05-22 20:30:23,1306096223,4954.98,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch10),Mislabeled
+2011-05-22 20:30:59,1306096259,5375.73,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20) + washer_dryer (Ch10),Mislabeled
+2011-05-22 20:33:30,1306096410,3224.95,washer_dryer (Ch20) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-22 20:34:07,1306096447,3054.52,bathroom_gfi (Ch12) + kitchen_outlets (Ch16),washer_dryer (Ch20) + washer_dryer (Ch10),Mislabeled
+2011-05-22 20:36:23,1306096583,3934.68,washer_dryer (Ch20) + microwave (Ch11),washer_dryer (Ch10),Mislabeled
+2011-05-22 20:36:59,1306096619,5394.76,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20) + washer_dryer (Ch10),Mislabeled
+2011-05-22 20:39:07,1306096747,3407.92,dishwaser (Ch6) + washer_dryer (Ch20),washer_dryer (Ch10),Mislabeled
+2011-05-22 20:39:43,1306096783,5081.82,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-05-22 20:39:54,1306096794,446.11,washer_dryer (Ch10),washer_dryer (Ch10),Correct
+2011-05-22 20:41:54,1306096914,5123.16,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-05-22 20:42:31,1306096951,5530.44,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-05-22 20:43:52,1306097032,2921.27,oven (Ch4) + bathroom_gfi (Ch12),Unknown Noise/Standby,Mislabeled
+2011-05-22 20:46:38,1306097198,733.91,dishwaser (Ch6) + lighting (Ch9),washer_dryer (Ch10),Mislabeled
+2011-05-22 20:46:45,1306097205,736.14,dishwaser (Ch6) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-05-22 20:47:37,1306097257,4606.23,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20) + washer_dryer (Ch10),Mislabeled
+2011-05-22 20:48:13,1306097293,4728.81,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch10),Mislabeled
+2011-05-22 20:51:42,1306097502,716.77,dishwaser (Ch6) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-05-22 21:32:34,1306099954,412.55,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-22 21:47:58,1306100878,5779.15,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-05-22 21:54:36,1306101276,3083.93,bathroom_gfi (Ch12) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-05-22 21:55:11,1306101311,4411.74,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-05-22 21:58:48,1306101528,3973.14,washer_dryer (Ch20) + microwave (Ch11),Unknown Noise/Standby,Mislabeled
+2011-05-22 21:59:25,1306101565,5631.89,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-05-22 22:02:30,1306101750,5179.18,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-05-22 22:03:06,1306101786,3880.51,washer_dryer (Ch20) + microwave (Ch11),washer_dryer (Ch20),Mislabeled
+2011-05-22 22:05:40,1306101940,2920.41,oven (Ch4) + bathroom_gfi (Ch12),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:06:17,1306101977,4460.11,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-05-22 22:08:33,1306102113,5013.85,washer_dryer (Ch20) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:09:08,1306102148,3552.54,washer_dryer (Ch20) + stove (Ch14),washer_dryer (Ch20),Mislabeled
+2011-05-22 22:11:48,1306102308,3463.95,dishwaser (Ch6) + washer_dryer (Ch20),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:12:23,1306102343,3905.73,washer_dryer (Ch20) + microwave (Ch11),washer_dryer (Ch20),Mislabeled
+2011-05-22 22:14:40,1306102480,4116.97,oven (Ch4) + washer_dryer (Ch20),washer_dryer (Ch20),Mislabeled
+2011-05-22 22:15:16,1306102516,4054.83,oven (Ch3) + washer_dryer (Ch20),washer_dryer (Ch20),Mislabeled
+2011-05-22 22:17:29,1306102649,4021.76,oven (Ch3) + washer_dryer (Ch20),washer_dryer (Ch20),Mislabeled
+2011-05-22 22:18:05,1306102685,4201.89,washer_dryer (Ch20) + bathroom_gfi (Ch12),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:20:17,1306102817,3727.7,washer_dryer (Ch20) + stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:20:54,1306102854,4108.62,oven (Ch4) + washer_dryer (Ch20),washer_dryer (Ch20),Mislabeled
+2011-05-22 22:23:05,1306102985,4265.26,washer_dryer (Ch20) + kitchen_outlets (Ch16),washer_dryer (Ch20),Mislabeled
+2011-05-22 22:34:40,1306103680,562.69,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-05-22 22:34:43,1306103683,587.63,dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:34:52,1306103692,985.05,stove (Ch14),microwave (Ch11),Mislabeled
+2011-05-22 22:35:14,1306103714,564.92,lighting (Ch9) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:35:24,1306103724,1311.62,refrigerator (Ch5) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:35:46,1306103746,809.28,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:35:56,1306103756,819.84,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-22 22:36:15,1306103775,512.25,lighting (Ch17) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-05-22 22:36:18,1306103778,738.87,dishwaser (Ch6) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-05-22 22:36:28,1306103788,1414.04,oven (Ch4),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:36:48,1306103808,523.78,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-05-22 22:37:00,1306103820,1505.43,bathroom_gfi (Ch12),microwave (Ch11),Mislabeled
+2011-05-22 22:37:22,1306103842,885.38,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-22 22:37:32,1306103852,1511.3,bathroom_gfi (Ch12),microwave (Ch11),Mislabeled
+2011-05-22 22:37:39,1306103859,3004.81,bathroom_gfi (Ch12) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:39:24,1306103964,368.35,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:39:33,1306103973,399.3,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:41:35,1306104095,788.27,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:41:44,1306104104,1304.32,refrigerator (Ch5) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:42:06,1306104126,1139.55,lighting (Ch17) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:42:16,1306104136,954.46,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:42:38,1306104158,1056.34,kitchen_outlets (Ch8) + stove (Ch14),microwave (Ch11),Mislabeled
+2011-05-22 22:42:48,1306104168,1104.34,kitchen_outlets (Ch8) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:43:10,1306104190,615.34,dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:43:20,1306104200,1103.88,kitchen_outlets (Ch8) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:43:42,1306104222,974.47,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:43:52,1306104232,927.04,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-22 22:44:22,1306104262,1002.12,stove (Ch14),microwave (Ch11),Mislabeled
+2011-05-22 22:44:35,1306104275,1286.53,refrigerator (Ch5) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:45:13,1306104313,274.92,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-05-22 22:45:15,1306104315,982.03,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:46:04,1306104364,1613.84,oven (Ch4) + refrigerator (Ch5),oven (Ch3) + oven (Ch4),Mislabeled
+2011-05-22 22:46:42,1306104402,1043.65,washer_dryer (Ch19) + stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:47:33,1306104453,2968.96,oven (Ch4) + kitchen_outlets (Ch16),oven (Ch3) + oven (Ch4) + microwave (Ch11),Mislabeled
+2011-05-22 22:49:45,1306104585,382.65,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:50:01,1306104601,408.57,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:52:09,1306104729,842.25,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-22 22:52:18,1306104738,1348.98,oven (Ch3),oven (Ch4) + microwave (Ch11),Mislabeled
+2011-05-22 22:52:40,1306104760,803.6,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-22 22:53:06,1306104786,1938.68,washer_dryer (Ch10) + bathroom_gfi (Ch12),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:53:12,1306104792,843.42,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-22 22:53:22,1306104802,1031.82,stove (Ch14),microwave (Ch11),Mislabeled
+2011-05-22 22:53:44,1306104824,803.88,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:53:54,1306104834,1080.7,lighting (Ch18) + stove (Ch14),microwave (Ch11),Mislabeled
+2011-05-22 22:54:43,1306104883,565.15,lighting (Ch9) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:54:46,1306104886,581.67,lighting (Ch9) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-22 22:55:43,1306104943,889.46,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-05-22 23:09:12,1306105752,516.24,lighting (Ch17) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-22 23:18:06,1306106286,612.5,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-22 23:21:05,1306106465,1151.29,lighting (Ch9) + kitchen_outlets (Ch15),microwave (Ch11),Mislabeled
+2011-05-22 23:37:32,1306107452,209.63,refrigerator (Ch5) + washer_dryer (Ch19),dishwaser (Ch6),Mislabeled
+2011-05-22 23:37:37,1306107457,207.87,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-05-22 23:40:18,1306107618,153.22,lighting (Ch9) + lighting (Ch17),dishwaser (Ch6),Mislabeled
+2011-05-22 23:40:47,1306107647,204.95,refrigerator (Ch5),Unknown Noise/Standby,Mislabeled
+2011-05-22 23:45:17,1306107917,194.81,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-05-22 23:45:47,1306107947,260.54,refrigerator (Ch5) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-05-22 23:53:19,1306108399,874.3,refrigerator (Ch5) + dishwaser (Ch6),dishwaser (Ch6),Mislabeled
+2011-05-22 23:55:18,1306108518,846.58,refrigerator (Ch5) + dishwaser (Ch6),dishwaser (Ch6),Mislabeled
+2011-05-22 23:55:32,1306108532,296.62,refrigerator (Ch5) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-05-22 23:55:34,1306108534,770.78,dishwaser (Ch6) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-05-22 23:58:32,1306108712,766.17,dishwaser (Ch6) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-05-22 23:58:48,1306108728,675.04,dishwaser (Ch6) + kitchen_outlets (Ch8),dishwaser (Ch6),Mislabeled
+2011-05-23 00:01:47,1306108907,944.85,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-23 00:02:02,1306108922,209.85,refrigerator (Ch5) + washer_dryer (Ch19),dishwaser (Ch6),Mislabeled
+2011-05-23 00:02:04,1306108924,893.3,refrigerator (Ch5) + dishwaser (Ch6),dishwaser (Ch6),Mislabeled
+2011-05-23 00:24:48,1306110288,748.65,dishwaser (Ch6) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-05-23 00:33:02,1306110782,143.92,lighting (Ch9) + lighting (Ch17),dishwaser (Ch6),Mislabeled
+2011-05-23 00:33:16,1306110796,207.04,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-05-23 00:34:02,1306110842,194.59,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-05-23 00:34:17,1306110857,204.47,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-05-23 00:35:03,1306110903,137.36,lighting (Ch9) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-05-23 00:35:17,1306110917,206.49,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-05-23 00:36:02,1306110962,139.79,lighting (Ch9) + lighting (Ch17),dishwaser (Ch6),Mislabeled
+2011-05-23 00:36:16,1306110976,192.52,refrigerator (Ch5),Unknown Noise/Standby,Mislabeled
+2011-05-23 00:37:02,1306111022,185.81,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-05-23 00:37:17,1306111037,203.84,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-05-23 00:46:24,1306111584,585.75,dishwaser (Ch6),dishwaser (Ch6),Correct
+2011-05-23 01:06:55,1306112815,801.83,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-05-23 01:24:25,1306113865,675.1,dishwaser (Ch6) + kitchen_outlets (Ch8),dishwaser (Ch6),Mislabeled
+2011-05-23 01:31:26,1306114286,432.45,washer_dryer (Ch10),dishwaser (Ch6),Mislabeled
+2011-05-23 10:56:48,1306148208,842.15,refrigerator (Ch5) + dishwaser (Ch6),kitchen_outlets (Ch15),Mislabeled
+2011-05-23 10:59:13,1306148353,319.44,refrigerator (Ch5) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-05-23 10:59:16,1306148356,877.03,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-23 11:00:13,1306148413,1111.9,kitchen_outlets (Ch8) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-05-23 11:01:40,1306148500,323.15,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-05-23 11:01:43,1306148503,824.06,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-23 11:02:34,1306148554,649.81,refrigerator (Ch5) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-23 11:03:40,1306148620,973.8,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-23 11:04:13,1306148653,727.28,dishwaser (Ch6) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-05-23 11:04:25,1306148665,947.69,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-23 11:05:24,1306148724,580.46,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-05-23 11:05:27,1306148727,476.34,washer_dryer (Ch10) + electric_heat (Ch13),refrigerator (Ch5) + microwave (Ch11),Mislabeled
+2011-05-23 11:05:29,1306148729,215.29,refrigerator (Ch5) + washer_dryer (Ch19),Unknown Noise/Standby,Mislabeled
+2011-05-23 11:06:24,1306148784,944.86,stove (Ch14),microwave (Ch11),Mislabeled
+2011-05-23 11:06:28,1306148788,606.26,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-23 11:06:43,1306148803,1073.49,kitchen_outlets (Ch15),microwave (Ch11),Mislabeled
+2011-05-23 11:34:17,1306150457,1039.97,washer_dryer (Ch19) + stove (Ch14),bathroom_gfi (Ch12),Mislabeled
+2011-05-23 11:39:16,1306150756,1214.81,kitchen_outlets (Ch8) + microwave (Ch11),bathroom_gfi (Ch12),Mislabeled
+2011-05-23 11:40:24,1306150824,1503.03,bathroom_gfi (Ch12),bathroom_gfi (Ch12),Correct
+2011-05-23 11:40:52,1306150852,1013.81,stove (Ch14),bathroom_gfi (Ch12),Mislabeled
+2011-05-23 12:07:33,1306152453,397.66,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-05-23 12:10:09,1306152609,650.62,refrigerator (Ch5) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-23 12:10:12,1306152612,436.28,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-23 12:10:49,1306152649,1014.16,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-23 12:14:06,1306152846,659.25,dishwaser (Ch6) + washer_dryer (Ch19),Unknown Noise/Standby,Mislabeled
+2011-05-23 12:14:09,1306152849,383.75,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-23 12:15:16,1306152916,1368.27,refrigerator (Ch5) + microwave (Ch11),microwave (Ch11),Mislabeled
+2011-05-23 17:32:30,1306171950,651.89,refrigerator (Ch5) + washer_dryer (Ch10),refrigerator (Ch5) + microwave (Ch11),Mislabeled
+2011-05-23 17:32:32,1306171952,428.47,washer_dryer (Ch10),refrigerator (Ch5) + microwave (Ch11),Mislabeled
+2011-05-23 17:33:30,1306172010,1544.76,washer_dryer (Ch19) + kitchen_outlets (Ch16),Unknown Noise/Standby,Mislabeled
+2011-05-23 22:20:46,1306189246,3583.84,washer_dryer (Ch20) + stove (Ch14),oven (Ch3) + microwave (Ch11),Mislabeled
+2011-05-23 22:21:19,1306189279,944.82,stove (Ch14),microwave (Ch11),Mislabeled
+2011-05-23 22:21:29,1306189289,1348.9,oven (Ch3),Unknown Noise/Standby,Mislabeled
+2011-05-23 22:21:50,1306189310,753.96,dishwaser (Ch6) + lighting (Ch9),refrigerator (Ch5) + microwave (Ch11),Mislabeled
+2011-05-23 22:22:01,1306189321,817.02,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-23 22:22:23,1306189343,1061.27,kitchen_outlets (Ch8) + stove (Ch14),microwave (Ch11),Mislabeled
+2011-05-23 22:22:33,1306189353,1286.32,refrigerator (Ch5) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-05-23 22:23:05,1306189385,975.16,stove (Ch14),microwave (Ch11),Mislabeled
+2011-05-23 22:23:27,1306189407,956.02,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-23 22:23:36,1306189416,1058.0,kitchen_outlets (Ch8) + stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-23 22:23:59,1306189439,849.83,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-23 22:24:09,1306189449,1150.6,lighting (Ch9) + kitchen_outlets (Ch15),microwave (Ch11),Mislabeled
+2011-05-23 22:24:31,1306189471,1123.1,lighting (Ch18) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-05-23 22:24:40,1306189480,831.98,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-23 22:25:12,1306189512,1036.56,stove (Ch14),microwave (Ch11),Mislabeled
+2011-05-23 22:25:21,1306189521,1162.99,microwave (Ch11),Unknown Noise/Standby,Mislabeled
+2011-05-23 22:25:43,1306189543,1098.27,electric_heat (Ch13) + kitchen_outlets (Ch15),microwave (Ch11),Mislabeled
+2011-05-23 22:25:52,1306189552,819.82,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-23 22:26:15,1306189575,953.17,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-23 22:26:20,1306189580,3331.06,dishwaser (Ch6) + washer_dryer (Ch20),oven (Ch3) + oven (Ch4),Mislabeled
+2011-05-23 22:26:25,1306189585,1387.8,oven (Ch3) + electric_heat (Ch13),Unknown Noise/Standby,Mislabeled
+2011-05-23 22:26:57,1306189617,907.5,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-23 22:27:19,1306189639,888.1,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-23 22:27:29,1306189649,1451.15,oven (Ch4) + kitchen_outlets (Ch8),Unknown Noise/Standby,Mislabeled
+2011-05-23 22:27:50,1306189670,650.63,refrigerator (Ch5) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-05-23 22:28:01,1306189681,1022.54,stove (Ch14),microwave (Ch11),Mislabeled
+2011-05-23 22:29:23,1306189763,2654.93,microwave (Ch11) + bathroom_gfi (Ch12),oven (Ch3) + oven (Ch4),Mislabeled
+2011-05-23 22:30:31,1306189831,4045.19,oven (Ch3) + washer_dryer (Ch20),Unknown Noise/Standby,Mislabeled
+2011-05-23 22:31:52,1306189912,263.64,refrigerator (Ch5) + lighting (Ch17),microwave (Ch11),Mislabeled
+2011-05-23 22:32:05,1306189925,1107.94,kitchen_outlets (Ch8) + kitchen_outlets (Ch15),microwave (Ch11),Mislabeled
+2011-05-23 22:32:27,1306189947,949.53,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-23 22:32:37,1306189957,1479.17,oven (Ch4) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-05-23 22:32:59,1306189979,590.8,dishwaser (Ch6),refrigerator (Ch5) + microwave (Ch11),Mislabeled
+2011-05-23 22:33:09,1306189989,1195.54,kitchen_outlets (Ch7) + microwave (Ch11),microwave (Ch11),Mislabeled
+2011-05-23 22:33:31,1306190011,1001.33,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-23 22:33:40,1306190020,819.94,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-23 22:34:22,1306190062,2933.6,oven (Ch4) + bathroom_gfi (Ch12),Unknown Noise/Standby,Mislabeled
+2011-05-23 22:34:50,1306190090,1353.23,oven (Ch3),microwave (Ch11),Mislabeled
+2011-05-23 22:37:45,1306190265,1743.63,refrigerator (Ch5) + kitchen_outlets (Ch16),oven (Ch3) + oven (Ch4),Mislabeled
+2011-05-23 22:41:01,1306190461,2420.48,oven (Ch3) + kitchen_outlets (Ch15),oven (Ch3) + oven (Ch4),Mislabeled
+2011-05-23 22:43:41,1306190621,227.37,refrigerator (Ch5) + kitchen_outlets (Ch8),microwave (Ch11),Mislabeled
+2011-05-23 22:43:43,1306190623,968.87,stove (Ch14),microwave (Ch11),Mislabeled
+2011-05-23 22:47:41,1306190861,989.35,stove (Ch14),microwave (Ch11),Mislabeled
+2011-05-23 22:54:09,1306191249,2102.62,stove (Ch14) + kitchen_outlets (Ch15),oven (Ch3) + oven (Ch4),Mislabeled
+2011-05-23 22:54:45,1306191285,2767.03,lighting (Ch18) + washer_dryer (Ch20),oven (Ch3) + oven (Ch4) + microwave (Ch11),Mislabeled
+2011-05-23 22:54:51,1306191291,943.19,stove (Ch14),microwave (Ch11),Mislabeled
+2011-05-23 22:55:49,1306191349,1191.33,washer_dryer (Ch19) + microwave (Ch11),microwave (Ch11),Mislabeled
+2011-05-23 23:09:29,1306192169,3299.15,dishwaser (Ch6) + washer_dryer (Ch20),Unknown Noise/Standby,Mislabeled
+2011-05-23 23:14:07,1306192447,387.9,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-23 23:27:57,1306193277,423.1,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-23 23:30:54,1306193454,1046.59,washer_dryer (Ch19) + stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-24 00:39:50,1306197590,607.36,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-24 00:39:52,1306197592,425.32,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-05-24 00:41:50,1306197710,1082.66,lighting (Ch18) + stove (Ch14),microwave (Ch11),Mislabeled
+2011-05-24 01:54:03,1306202043,574.45,lighting (Ch9) + washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-05-24 01:57:02,1306202222,973.93,stove (Ch14),microwave (Ch11),Mislabeled
+2011-05-24 02:30:21,1306204221,204.09,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-05-24 02:30:26,1306204226,144.91,lighting (Ch9) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-05-24 02:33:05,1306204385,110.32,kitchen_outlets (Ch8) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-05-24 02:33:35,1306204415,210.02,refrigerator (Ch5) + washer_dryer (Ch19),dishwaser (Ch6),Mislabeled
+2011-05-24 02:38:06,1306204686,137.72,lighting (Ch9) + lighting (Ch17),dishwaser (Ch6),Mislabeled
+2011-05-24 02:38:35,1306204715,279.4,refrigerator (Ch5) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-05-24 02:46:07,1306205167,884.02,refrigerator (Ch5) + dishwaser (Ch6),dishwaser (Ch6),Mislabeled
+2011-05-24 02:48:05,1306205285,1019.91,stove (Ch14),dishwaser (Ch6),Mislabeled
+2011-05-24 02:48:22,1306205302,770.9,dishwaser (Ch6) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-05-24 02:51:21,1306205481,832.01,refrigerator (Ch5) + dishwaser (Ch6),Unknown Noise/Standby,Mislabeled
+2011-05-24 02:51:35,1306205495,323.64,refrigerator (Ch5) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-05-24 02:51:37,1306205497,752.46,dishwaser (Ch6) + lighting (Ch9),dishwaser (Ch6),Mislabeled
+2011-05-24 02:54:35,1306205675,649.64,refrigerator (Ch5) + washer_dryer (Ch10),dishwaser (Ch6),Mislabeled
+2011-05-24 02:54:51,1306205691,652.35,refrigerator (Ch5) + washer_dryer (Ch10),dishwaser (Ch6),Mislabeled
+2011-05-24 03:20:02,1306207202,869.65,refrigerator (Ch5) + dishwaser (Ch6),dishwaser (Ch6),Mislabeled
+2011-05-24 03:22:01,1306207321,131.26,lighting (Ch9) + lighting (Ch18),dishwaser (Ch6),Mislabeled
+2011-05-24 03:22:16,1306207336,225.3,refrigerator (Ch5) + electric_heat (Ch13),Unknown Noise/Standby,Mislabeled
+2011-05-24 03:28:17,1306207697,215.82,refrigerator (Ch5) + washer_dryer (Ch19),Unknown Noise/Standby,Mislabeled
+2011-05-24 03:28:31,1306207711,221.77,refrigerator (Ch5) + kitchen_outlets (Ch7),Unknown Noise/Standby,Mislabeled
+2011-05-24 03:29:17,1306207757,158.94,lighting (Ch9) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-05-24 03:29:31,1306207771,221.09,refrigerator (Ch5) + kitchen_outlets (Ch7),Unknown Noise/Standby,Mislabeled
+2011-05-24 03:30:16,1306207816,123.97,lighting (Ch9) + lighting (Ch18),dishwaser (Ch6),Mislabeled
+2011-05-24 03:30:31,1306207831,221.27,refrigerator (Ch5) + kitchen_outlets (Ch7),Unknown Noise/Standby,Mislabeled
+2011-05-24 03:31:17,1306207877,206.56,refrigerator (Ch5),dishwaser (Ch6),Mislabeled
+2011-05-24 03:31:31,1306207891,221.05,refrigerator (Ch5) + kitchen_outlets (Ch7),Unknown Noise/Standby,Mislabeled
+2011-05-24 03:32:17,1306207937,153.39,lighting (Ch9) + lighting (Ch17),dishwaser (Ch6),Mislabeled
+2011-05-24 03:32:31,1306207951,220.08,refrigerator (Ch5) + kitchen_outlets (Ch7),Unknown Noise/Standby,Mislabeled
+2011-05-24 03:41:38,1306208498,876.97,refrigerator (Ch5) + dishwaser (Ch6),dishwaser (Ch6),Mislabeled
+2011-05-24 04:03:01,1306209781,631.14,dishwaser (Ch6),dishwaser (Ch6),Correct
+2011-05-24 04:20:31,1306210831,974.9,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-24 04:27:31,1306211251,259.59,refrigerator (Ch5) + lighting (Ch17),Unknown Noise/Standby,Mislabeled
+2011-05-24 04:33:30,1306211610,365.12,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-24 10:54:25,1306234465,738.95,dishwaser (Ch6) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-05-24 10:55:27,1306234527,333.08,refrigerator (Ch5) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-05-24 10:55:29,1306234529,724.16,dishwaser (Ch6) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-05-24 10:56:37,1306234597,859.98,refrigerator (Ch5) + dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-24 11:00:26,1306234826,671.02,dishwaser (Ch6) + kitchen_outlets (Ch8),Unknown Noise/Standby,Mislabeled
+2011-05-24 11:01:28,1306234888,543.01,lighting (Ch9) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-24 11:01:30,1306234890,691.88,dishwaser (Ch6) + lighting (Ch18),Unknown Noise/Standby,Mislabeled
+2011-05-24 11:02:05,1306234925,564.26,lighting (Ch9) + washer_dryer (Ch10),kitchen_outlets (Ch15),Mislabeled
+2011-05-24 11:02:16,1306234936,661.52,dishwaser (Ch6) + kitchen_outlets (Ch7),kitchen_outlets (Ch15),Mislabeled
+2011-05-24 11:02:27,1306234947,1125.64,lighting (Ch18) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-05-24 11:06:40,1306235200,437.45,washer_dryer (Ch10),microwave (Ch11),Mislabeled
+2011-05-24 11:06:43,1306235203,459.49,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-24 11:06:49,1306235209,766.33,dishwaser (Ch6) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-05-24 11:07:27,1306235247,1141.96,lighting (Ch17) + kitchen_outlets (Ch15),Unknown Noise/Standby,Mislabeled
+2011-05-24 11:09:51,1306235391,1425.37,oven (Ch3) + lighting (Ch17),kitchen_outlets (Ch16),Mislabeled
+2011-05-24 11:31:31,1306236691,544.91,lighting (Ch9) + washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-24 11:31:34,1306236694,436.4,washer_dryer (Ch10),refrigerator (Ch5) + microwave (Ch11),Mislabeled
+2011-05-24 11:33:32,1306236812,1014.01,stove (Ch14),Unknown Noise/Standby,Mislabeled
+2011-05-24 11:48:04,1306237684,873.33,refrigerator (Ch5) + dishwaser (Ch6),bathroom_gfi (Ch12),Mislabeled
+2011-05-24 11:49:53,1306237793,1350.5,oven (Ch3),bathroom_gfi (Ch12),Mislabeled
+2011-05-24 11:49:57,1306237797,1583.54,lighting (Ch17) + bathroom_gfi (Ch12),bathroom_gfi (Ch12),Mislabeled
+2011-05-24 11:52:18,1306237938,1270.76,refrigerator (Ch5) + kitchen_outlets (Ch15),bathroom_gfi (Ch12),Mislabeled
+2011-05-24 12:00:09,1306238409,729.78,dishwaser (Ch6) + lighting (Ch9),washer_dryer (Ch10),Mislabeled
+2011-05-24 12:09:01,1306238941,525.28,lighting (Ch9) + washer_dryer (Ch10),washer_dryer (Ch10),Mislabeled
+2011-05-24 12:09:09,1306238949,673.61,dishwaser (Ch6) + kitchen_outlets (Ch8),washer_dryer (Ch10),Mislabeled
+2011-05-24 12:10:02,1306239002,654.48,refrigerator (Ch5) + washer_dryer (Ch10),washer_dryer (Ch10),Mislabeled
+2011-05-24 12:12:49,1306239169,694.41,dishwaser (Ch6) + lighting (Ch18),washer_dryer (Ch10),Mislabeled
+2011-05-24 12:13:57,1306239237,662.96,dishwaser (Ch6) + kitchen_outlets (Ch7),washer_dryer (Ch10),Mislabeled
+2011-05-24 12:15:53,1306239353,387.56,washer_dryer (Ch10),washer_dryer (Ch10),Correct
+2011-05-24 12:19:50,1306239590,658.18,dishwaser (Ch6) + washer_dryer (Ch19),washer_dryer (Ch10),Mislabeled
+2011-05-24 12:20:43,1306239643,349.46,refrigerator (Ch5) + lighting (Ch9),Unknown Noise/Standby,Mislabeled
+2011-05-24 12:20:51,1306239651,672.16,dishwaser (Ch6) + kitchen_outlets (Ch8),Unknown Noise/Standby,Mislabeled
+2011-05-24 12:23:47,1306239827,554.08,lighting (Ch9) + washer_dryer (Ch10),washer_dryer (Ch10),Mislabeled
+2011-05-24 12:25:48,1306239948,1424.93,oven (Ch3) + lighting (Ch17),bathroom_gfi (Ch12),Mislabeled
+2011-05-24 12:27:17,1306240037,1242.02,lighting (Ch17) + microwave (Ch11),Unknown Noise/Standby,Mislabeled
+2011-05-24 12:30:23,1306240223,603.33,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-24 12:30:26,1306240226,441.34,washer_dryer (Ch10),Unknown Noise/Standby,Mislabeled
+2011-05-24 12:31:22,1306240282,1199.27,microwave (Ch11) + electric_heat (Ch13),microwave (Ch11),Mislabeled
+2011-05-24 12:34:13,1306240453,605.56,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-24 12:34:16,1306240456,343.58,refrigerator (Ch5) + lighting (Ch9),microwave (Ch11),Mislabeled
+2011-05-24 12:35:33,1306240533,1431.84,oven (Ch4) + washer_dryer (Ch19),Unknown Noise/Standby,Mislabeled
+2011-05-24 12:39:51,1306240791,606.02,dishwaser (Ch6),microwave (Ch11),Mislabeled
+2011-05-24 12:39:54,1306240794,405.22,washer_dryer (Ch10),refrigerator (Ch5) + microwave (Ch11),Mislabeled
+2011-05-24 12:41:51,1306240911,1424.0,oven (Ch3) + lighting (Ch17),microwave (Ch11),Mislabeled
